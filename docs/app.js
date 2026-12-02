@@ -31,6 +31,17 @@
   const dateText = (value) => !value ? 'Bez terminu' : new Intl.DateTimeFormat('pl-PL', {day:'numeric',month:'short',year:'numeric',timeZone:'UTC'}).format(new Date(value+'T12:00:00Z'));
   const cashText = (entry) => entry.prize;
   const isExpired = (e) => Boolean(e.deadline && e.deadline < ymdToday());
+  const isUpcoming = (e) => Boolean(!isExpired(e) && e.startDate && e.startDate > ymdToday());
+
+  function renderHeroStats() {
+    const closed = state.entries.filter(isExpired).length;
+    const upcoming = state.entries.filter(isUpcoming).length;
+    $('total-hero').textContent = String(state.entries.length);
+    $('open-hero').textContent = String(state.entries.length - closed - upcoming);
+    $('closed-hero').textContent = String(closed);
+    $('upcoming-hero').textContent = String(upcoming);
+    $('upcoming-hero-wrap').hidden = upcoming === 0;
+  }
 
   function announcement(msg) {
     toast.textContent = msg;
@@ -59,6 +70,7 @@
   }
 
   function statusOf(e) {
+    if (isUpcoming(e)) return {label:`Nabór od ${dateText(e.startDate)}`,css:'continuous'};
     if (!e.deadline) return {label:'Bez daty końca',css:'continuous'};
     const days=dateDays(e.deadline);
     if(days<0) return {label:'Po terminie',css:'expired'};
@@ -263,7 +275,17 @@
       try {const saved=JSON.parse(localStorage.getItem('oaza-literary-favorites')||'[]');state.favorites=new Set(Array.isArray(saved)?saved:[]);}catch{}
       const genres=[...new Set(state.entries.flatMap(e=>e.genres))].sort((a,b)=>a.localeCompare(b,'pl'));
       for(const genre of genres) {const opt=document.createElement('option');opt.value=genre;opt.textContent=genre;controls.genre.appendChild(opt);}
-      $('total-hero').textContent=String(state.entries.length);
+      renderHeroStats();
+      let lastStatsDay = ymdToday();
+      const refreshDay = () => {
+        if (lastStatsDay !== ymdToday()) {
+          lastStatsDay = ymdToday();
+          renderHeroStats();
+          render();
+        }
+      };
+      window.setInterval(refreshDay, 60000);
+      document.addEventListener('visibilitychange', refreshDay);
       $('count-all').textContent=String(state.entries.length);
       initEvents();
       const detailId=restoreQuery();

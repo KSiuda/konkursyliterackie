@@ -6,7 +6,7 @@
   <meta name="theme-color" content="#143b33">
   <meta name="description" content="Przejrzysty katalog konkursów literackich i naborów dla piszących. Filtruj po gatunku, terminie, nagrodach i formie.">
   <title>Mapa konkursów literackich — dla Oazy Czytelników</title>
-  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./styles.css?v=20261202-3">
 </head>
 <body>
   <a class="skip" href="#results">Przejdź do wyników</a>
@@ -19,9 +19,10 @@
         <p>Proza, poezja, fantastyka, scenariusze i więcej. Jedna lista, którą możesz przeszukiwać, filtrować i podawać dalej.</p>
       </div>
       <div class="hero-foot">
-        <span><strong id="total-hero">52</strong> pozycji w zestawieniu</span>
+        <span><strong id="total-hero">—</strong> pozycji w zestawieniu</span>
         <span class="hero-divider"></span>
         <span>Stan danych: <strong id="data-updated">—</strong></span>
+        <span class="hero-statuses"><span>Otwarte: <strong id="open-hero">—</strong></span><span>Zakończone: <strong id="closed-hero">—</strong></span><span id="upcoming-hero-wrap" hidden>Zapowiedziane: <strong id="upcoming-hero">—</strong></span></span>
       </div>
     </div>
   </header>
@@ -150,6 +151,6 @@
     <div class="dialog-content" id="detail-content"></div>
   </dialog>
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
-  <script src="./app.js" defer></script>
+  <script src="./app.js?v=20261202-3" defer></script>
 </body>
 </html>
