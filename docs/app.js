@@ -252,6 +252,14 @@
       if(!res.ok) throw Error(`HTTP ${res.status}`);
       const data=await res.json();
       state.entries=data.entries;
+      const updatedLabel = $('data-updated');
+      if (updatedLabel) {
+        const value = data.updated;
+        const date = typeof value === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(value) ? new Date(value+'T12:00:00Z') : null;
+        updatedLabel.textContent = date && Number.isFinite(date.getTime()) && date.toISOString().slice(0,10) === value
+          ? new Intl.DateTimeFormat('pl-PL', {day:'numeric', month:'long', year:'numeric', timeZone:'UTC'}).format(date)
+          : 'Nie podano';
+      }
       try {const saved=JSON.parse(localStorage.getItem('oaza-literary-favorites')||'[]');state.favorites=new Set(Array.isArray(saved)?saved:[]);}catch{}
       const genres=[...new Set(state.entries.flatMap(e=>e.genres))].sort((a,b)=>a.localeCompare(b,'pl'));
       for(const genre of genres) {const opt=document.createElement('option');opt.value=genre;opt.textContent=genre;controls.genre.appendChild(opt);}
