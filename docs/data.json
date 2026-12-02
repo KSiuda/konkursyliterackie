@@ -2036,6 +2036,107 @@
       "otherLinks": [
         "https://informacjelodzkie.pl/20261201765572/wiersze-moga-trafic-do-ksiazki-kwadratura-szuka-poetow-z-calej-polski"
       ]
+    },
+    {
+      "id": "k63",
+      "title": "Rynna Poetycka im. Leszka Długosza • XIV, Toruń",
+      "deadline": "2026-12-15",
+      "categories": [
+        "Poezja"
+      ],
+      "genres": [
+        "Poezja"
+      ],
+      "type": "Konkurs",
+      "language": "polski",
+      "conditional": false,
+      "summary": "Ogólnopolski konkurs poetycki dostępny również dorosłym.",
+      "length": "Zestaw 1–3 wierszy w jednym pliku Word.",
+      "format": "Poezja",
+      "submission": "Na rynnapoetycka@interia.pl lub do skrzynki w bibliotece ZSPS i VIII LO w Toruniu. Godło słowne i kategoria wiekowa przy wierszach; dane kontaktowe w treści maila; oświadczenie z załącznika nr 2 do 15.12.",
+      "eligibility": "Uczniowie klas 7–8, szkół średnich i dorośli; młodsi w osobnej kategorii.",
+      "fee": null,
+      "feeClass": "niepotwierdzone",
+      "prize": "Bony, książki, nagrody rzeczowe i możliwa publikacja w antologii.",
+      "topCashPln": null,
+      "prizeTypes": [
+        "Rzeczowe / inne",
+        "Publikacja"
+      ],
+      "rules": "Zakaz plagiatu, cytaty ze źródłem. Organizator zastrzega nieodpłatną publikację w związku z konkursem. Finał 29.01.2027.",
+      "link": "https://8lo.torun.pl/images/stories/rynna-poetycka/rynna-regulamin-2026-2027.pdf",
+      "linkType": "organizator",
+      "otherLinks": [
+        "https://edupolis.pl/2767%2Cxiv-edycja-konkursu-rynna-poetycka"
+      ]
+    },
+    {
+      "id": "k64",
+      "title": "Świąteczne zda(e)rzenie • X, Dąbrowa Górnicza",
+      "deadline": "2026-12-31",
+      "categories": [
+        "Proza"
+      ],
+      "genres": [
+        "Dowolna"
+      ],
+      "type": "Konkurs",
+      "language": "polski",
+      "conditional": true,
+      "summary": "Konkurs na opowiadanie bożonarodzeniowe z obowiązkowymi wyrażeniami.",
+      "length": "Według lokalnego ogłoszenia 1–3 strony A4, TNR 12; wszystkie wymagane wyrażenia w oryginalnej formie.",
+      "format": "Opowiadanie",
+      "submission": "E-mail, poczta lub osobiście w Bibliotece Głównej. Sprawdź aktualny regulamin i formularz organizatora.",
+      "eligibility": "Warunki wiekowe i pozostałe wymogi niepotwierdzone w pełnym regulaminie tej edycji.",
+      "fee": null,
+      "feeClass": "niepotwierdzone",
+      "prize": "Nagrody dla autorów wybranych prac; szczegóły niepotwierdzone.",
+      "topCashPln": null,
+      "prizeTypes": [
+        "Inne / nieokreślone"
+      ],
+      "rules": "Termin i zadanie potwierdzone w komunikacie miejskim z 30.11.2026. Pełny regulamin i lista obowiązkowych wyrażeń do sprawdzenia na stronie biblioteki.",
+      "link": "https://aktywna.dg.pl/aktualnosci/534-w-grudniu-biblioteka-pokaze-swiateczne-oblicze-bedzie-atrakcyjnie-i-kreatywnie",
+      "linkType": "organizator",
+      "otherLinks": [
+        "https://biblioteka-dg.pl/",
+        "https://dabrowski24.pl/20261201171470/bobr-piernikowa-latte-i-swiateczny-sekret-biblioteka-czeka-na-opowiadania"
+      ]
+    },
+    {
+      "id": "k65",
+      "title": "Narracje nieobecne • III, Teatr Telewizji (zapowiedź)",
+      "deadline": "2027-02-28",
+      "categories": [
+        "Inne"
+      ],
+      "genres": [
+        "Scenariusz",
+        "Dramat"
+      ],
+      "type": "Konkurs",
+      "language": "polski",
+      "conditional": true,
+      "summary": "Konkurs dramatopisarski na komedię pod hasłem „Żarty się skończyły?”. Nabór rusza dopiero 2.02.2027.",
+      "length": "Jeden scenariusz teatralny do realizacji w Teatrze Telewizji; szczegółowe wymogi formalne w regulaminie.",
+      "format": "Scenariusz teatralny",
+      "submission": "Elektronicznie od 2 do 28 lutego 2027, według procedury konkursowej.",
+      "eligibility": "Pełnoletni autorzy. Nabór jeszcze nie jest otwarty.",
+      "fee": null,
+      "feeClass": "niepotwierdzone",
+      "prize": "75 000 zł i realizacja, 25 000 zł oraz 15 000 zł.",
+      "topCashPln": 75000,
+      "prizeTypes": [
+        "Pieniądze",
+        "Rzeczowe / inne"
+      ],
+      "rules": "Przed zgłoszeniem sprawdź wymogi formalne i warunki przeniesienia praw majątkowych do zwycięskiego utworu. Nie wysyłaj przed otwarciem naboru.",
+      "link": "https://teatrtv.vod.tvp.pl/95377778/teatr-telewizji-nowy-sezon-20262027-premiery-i-nowosci",
+      "linkType": "organizator",
+      "otherLinks": [
+        "https://s.tvp.pl/repository/attachment/f/a/0/fa0de71e384b4fb8ba4e6716bad08c07.pdf",
+        "https://aktualnekonkursy.pl/ad/konkursy-literackie%2C3/narracje-nieobecne-konkurs-na-scenariusz-teatralny-dla-teatru-telewizji%2C24938"
+      ]
     }
   ]
 }
