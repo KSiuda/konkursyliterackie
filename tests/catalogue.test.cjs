@@ -1,0 +1,18 @@
+const assert=require('node:assert/strict');const C=require('../docs/core.js');const D=require('../docs/data.json');const t='2026-12-02',es=D.entries;let n=0;function test(name,fn){fn();n++;console.log('PASS '+name);}
+test('schema and unique IDs',()=>{assert.equal(new Set(es.map(e=>e.id)).size,es.length);assert(C.validDate(D.updated));for(const e of es){assert(e.id&&e.title&&e.categories.length);for(const k of ['forms','submissionMethods','genres','prizeTypes','otherLinks'])assert(Array.isArray(e[k]),e.id+' '+k);for(const k of ['deadline','startDate','addedAt','lastVerifiedAt'])assert(e[k]===null||C.validDate(e[k]),e.id+' '+k);if(e.startDate&&e.deadline)assert(e.startDate<=e.deadline);for(const u of [e.link,...e.otherLinks])assert(/^https?:\/\//.test(u));}});
+test('status boundary',()=>{assert.equal(C.status({deadline:t},t),'open');assert.equal(C.status({deadline:'2026-12-01'},t),'closed');assert.equal(C.status({startDate:'2027-01-01'},t),'upcoming');assert.equal(C.status({},t),'open');});
+test('partition',()=>{const c=C.counts(es,t);assert.equal(c.open+c.closed+c.upcoming,c.total);assert.equal(C.filter(es,{status:'open'},t).length,c.open);assert.equal(C.filter(es,{status:'closed'},t).length,c.closed);assert.equal(C.filter(es,{status:'upcoming'},t).length,c.upcoming);});
+test('archive',()=>assert.equal(C.filter(es,{status:'all'},t).length,es.length));
+test('Polish search and multiword',()=>assert(C.filter(es,{q:'lodzki kwadratura'},t).some(e=>e.id==='k62')));
+test('umbrella fantasy',()=>assert(['k16','k20'].every(id=>C.filter(es,{genre:'Fantastyka'},t).some(e=>e.id===id))));
+test('scenarios',()=>assert(['k21','k54','k65'].every(id=>C.filter(es,{type:'Scenariusze'},t).some(e=>e.id===id))));
+test('poetry',()=>assert(C.filter(es,{category:'Poezja'},t).every(e=>e.categories.includes('Poezja'))));
+test('money threshold',()=>assert(C.filter(es,{prize:'pln10000'},t).every(e=>e.topCashPln>=10000)));
+test('week',()=>assert(C.filter(es,{date:'week'},t).every(e=>C.days(e.deadline,t)>=0&&C.days(e.deadline,t)<=7)));
+test('favorites',()=>assert.deepEqual(C.filter(es,{fav:true},t,{favorites:new Set(['k62'])}).map(e=>e.id),['k62']));
+test('organizer',()=>assert.deepEqual(C.filter(es,{stage:'writing'},t,{organizer:{k62:{stage:'writing'},k63:{stage:'sent'}}}).map(e=>e.id),['k62']));
+test('forms, method, AI and debut',()=>{for(const [k,v] of [['form','Wiersz'],['method','E-mail'],['ai','Zakaz generowania tekstu'],['debut','Dopuszcza debiutantów']]){const r=C.filter(es,{[k]:v},t);assert(r.length>0);assert(r.every(e=>k==='form'?e.forms.includes(v):k==='method'?e.submissionMethods.includes(v):k==='ai'?e.aiPolicy===v:e.debutPolicy===v));}});
+test('new badge',()=>{assert(C.isNew({addedAt:t},t));assert(!C.isNew({addedAt:'2026-12-03'},t));assert(!C.isNew({addedAt:'2026-11-25'},t));});
+test('calendar',()=>{assert.equal(C.monthDays('2026-12')[0],null);assert.equal(C.monthDays('2026-12').at(-1),'2026-12-31');assert.equal(C.monthDays('2028-02').at(-1),'2028-02-29');assert.equal(C.shiftMonth('2026-12',1),'2027-01');});
+test('ICS',()=>{const s=C.ics([{id:'x',title:'A, B; Ł',deadline:'2026-12-31',submission:'a\nb',link:'https://example.com'},{id:'y',deadline:null}],new Date('2026-12-02T00:00:00Z'));assert(s.includes('DTSTART;VALUE=DATE:20261231'));assert(s.includes('DTEND;VALUE=DATE:20270101'));assert(s.includes('A\\, B\\; Ł'));assert.equal((s.match(/BEGIN:VEVENT/g)||[]).length,1);assert(s.split('\r\n').every(l=>Buffer.byteLength(l)<=75));});
+console.log(n+' regression tests passed');

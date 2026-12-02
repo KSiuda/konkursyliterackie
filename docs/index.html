@@ -6,7 +6,7 @@
   <meta name="theme-color" content="#143b33">
   <meta name="description" content="Przejrzysty katalog konkursów literackich i naborów dla piszących. Filtruj po gatunku, terminie, nagrodach i formie.">
   <title>Mapa konkursów literackich — dla Oazy Czytelników</title>
-  <link rel="stylesheet" href="./styles.css?v=20261202-3">
+  <link rel="stylesheet" href="./styles.css?v=20261202-4">
 </head>
 <body>
   <a class="skip" href="#results">Przejdź do wyników</a>
@@ -22,7 +22,7 @@
         <span><strong id="total-hero">—</strong> pozycji w zestawieniu</span>
         <span class="hero-divider"></span>
         <span>Stan danych: <strong id="data-updated">—</strong></span>
-        <span class="hero-statuses"><span>Otwarte: <strong id="open-hero">—</strong></span><span>Zakończone: <strong id="closed-hero">—</strong></span><span id="upcoming-hero-wrap" hidden>Zapowiedziane: <strong id="upcoming-hero">—</strong></span></span>
+        <span class="hero-statuses" role="group" aria-label="Filtr statusu"><button type="button" data-status="open">Otwarte: <strong id="open-hero">—</strong></button><button type="button" data-status="closed">Zakończone: <strong id="closed-hero">—</strong></button><button type="button" data-status="upcoming">Zapowiedziane: <strong id="upcoming-hero">—</strong></button><button type="button" data-status="all">Wszystkie</button></span>
       </div>
     </div>
   </header>
@@ -39,17 +39,19 @@
 
       <label class="search-field" for="search-input">
         <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg>
-        <input type="search" id="search-input" autocomplete="off" placeholder="Wpisz nazwę, gatunek, miasto lub temat…">
+        <input type="search" aria-label="Szukaj konkursu" id="search-input" autocomplete="off" placeholder="Wpisz nazwę, gatunek, miasto lub temat…">
         <kbd>/</kbd>
       </label>
 
       <div class="categories" role="group" aria-label="Rodzaj twórczości">
-        <button type="button" class="category active" data-category="Wszystkie" aria-pressed="true">Wszystkie <span id="count-all">52</span></button>
+        <button type="button" class="category active" data-category="Wszystkie" aria-pressed="true">Wszystkie <span id="count-all">—</span></button>
         <button type="button" class="category" data-category="Proza" aria-pressed="false">Proza</button>
         <button type="button" class="category" data-category="Poezja" aria-pressed="false">Poezja</button>
         <button type="button" class="category" data-category="Inne" aria-pressed="false">Inne formy</button>
       </div>
 
+      <button class="secondary-action mobile-filters" id="filter-toggle" type="button" aria-expanded="false" aria-controls="extra-filters">Więcej filtrów <span id="filter-count"></span></button>
+      <div id="extra-filters" class="extra-filters">
       <div class="filter-grid">
         <label class="select-label">Gatunek / temat
           <select id="genre-filter"><option value="">Wszystkie gatunki</option></select>
@@ -98,15 +100,20 @@
             <option value="angielski">Angielski (także mieszane)</option>
           </select>
         </label>
+        <label class="select-label">Forma tekstu<select id="form-filter"><option value="">Wszystkie formy</option></select></label>
+        <label class="select-label">Sposób zgłoszenia<select id="method-filter"><option value="">Dowolny sposób</option></select></label>
+        <label class="select-label">Zasady AI<select id="ai-filter"><option value="">Wszystkie zasady</option></select></label>
+        <label class="select-label">Debiutanci<select id="debut-filter"><option value="">Wszystkie warunki</option></select></label>
       </div>
-      <div class="filter-note">* Filtr kwot obejmuje tylko jednoznacznie podaną najwyższą nagrodę pieniężną w PLN, nie łączną pulę ani wartość nagród rzeczowych.</div>
+      <div class="filter-note">* Filtr kwot obejmuje tylko jednoznacznie podaną najwyższą nagrodę pieniężną w PLN, nie łączną pulę ani wartość nagród rzeczowych. Niepotwierdzone zasady nie oznaczają zgody organizatora.</div>
+      </div>
     </section>
 
     <section class="results" id="results" aria-labelledby="results-heading">
       <div class="results-toolbar">
         <div>
           <span class="section-kicker">PRZEGLĄD OGŁOSZEŃ</span>
-          <h2 id="results-heading">Dostępne możliwości <span class="results-count" id="results-count">52</span></h2>
+          <h2 id="results-heading">Dostępne możliwości <span class="results-count" id="results-count">—</span></h2>
         </div>
         <div class="results-controls">
           <label class="sort-label" for="sort-filter">Sortuj
@@ -114,19 +121,21 @@
               <option value="soon">Najbliższy termin</option>
               <option value="later">Najpóźniejszy termin</option>
               <option value="prize">Nagroda główna w PLN</option>
-              <option value="alpha">Nazwa A–Z</option>
+              <option value="alpha">Nazwa A–Z</option><option value="new">Ostatnio dodane</option>
             </select>
           </label>
           <button id="share-filters" class="share-button" type="button" title="Kopiuj link z aktualnymi filtrami">Udostępnij widok <span aria-hidden="true">↗</span></button>
         </div>
       </div>
       <div class="toggle-strip">
-        <label class="check-option"><input type="checkbox" id="show-expired"><span>Pokaż po terminie</span></label>
+        <label class="select-label status-control">Status<select id="status-filter"><option value="open">Otwarte</option><option value="closed">Zakończone</option><option value="upcoming">Zapowiedziane</option><option value="all">Wszystkie</option></select></label><label class="check-option"><input type="checkbox" id="new-only"><span>Nowe (7 dni)</span></label>
         <label class="check-option"><input type="checkbox" id="only-favorites"><span>★ Tylko zapisane</span></label>
-        <span class="snapshot-tag" id="snapshot-tag">Zestawienie aktualizowane ręcznie</span>
+        <label class="select-label status-control">Organizer<select id="stage-filter"><option value="">Wszystkie</option><option value="any">Moje zgłoszenia</option><option value="plan">Planuję</option><option value="writing">Piszę</option><option value="sent">Wysłane</option><option value="waiting">Czekam na wynik</option><option value="done">Zakończone</option></select></label>
       </div>
 
-      <div class="list-header" aria-hidden="true">
+      <div class="view-bar"><div role="group" aria-label="Widok"><button type="button" class="secondary-action" data-view="list" aria-pressed="true">Lista</button><button type="button" class="secondary-action" data-view="calendar" aria-pressed="false">Kalendarz</button></div><button type="button" class="secondary-action" id="export-ics">Pobierz terminy (.ics)</button></div>
+      <div id="calendar-view" hidden><div class="calendar-toolbar"><button type="button" id="prev-month" class="secondary-action" aria-label="Poprzedni miesiąc">‹</button><h3 id="calendar-title"></h3><button type="button" id="next-month" class="secondary-action" aria-label="Następny miesiąc">›</button></div><div id="calendar-grid" class="calendar-grid"></div><div id="calendar-day" class="calendar-day"></div><p id="calendar-undated"></p></div>
+      <div class="list-header" id="list-header" aria-hidden="true">
         <span>Ogłoszenie / tematyka</span><span>Termin</span><span>Nagroda</span><span></span>
       </div>
       <div id="entries" class="entries" aria-live="polite" aria-busy="true"></div>
@@ -138,9 +147,10 @@
       </div>
     </section>
 
+    <details class="history-panel"><summary>Historia aktualizacji</summary><div id="history-list"></div></details>
     <aside class="disclaimer" aria-label="Ważna informacja">
       <div class="disclaimer-symbol">i</div>
-      <div><strong>Zanim wyślesz tekst</strong><p>To nieoficjalny, ręcznie opracowany katalog na podstawie informacji dostępnych 6.11.2026. Daty, nagrody i warunki mogą się zmienić. Zawsze przeczytaj regulamin organizatora. Wpisowe oznaczone jako „niepotwierdzone” nie musi być bezpłatne. Występy sceniczne wymagają zwykle obecności na miejscu, a część konkursów ma dodatkowe wymogi osobowe lub publikacyjne.</p></div>
+      <div><strong>Zanim wyślesz tekst</strong><p>To nieoficjalny, ręcznie opracowany katalog na podstawie informacji dostępnych w dniu ostatniej aktualizacji katalogu. Nie wszystkie regulaminy są ponownie weryfikowane podczas każdej aktualizacji. Daty, nagrody i warunki mogą się zmienić. Zawsze przeczytaj regulamin organizatora. Wpisowe oznaczone jako „niepotwierdzone” nie musi być bezpłatne. Występy sceniczne wymagają zwykle obecności na miejscu, a część konkursów ma dodatkowe wymogi osobowe lub publikacyjne.</p></div>
     </aside>
   </main>
 
@@ -151,6 +161,7 @@
     <div class="dialog-content" id="detail-content"></div>
   </dialog>
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
-  <script src="./app.js?v=20261202-3" defer></script>
+  <script src="./core.js?v=20261202-4" defer></script>
+  <script src="./app.js?v=20261202-4" defer></script>
 </body>
 </html>

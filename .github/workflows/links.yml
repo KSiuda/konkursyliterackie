@@ -1,0 +1,21 @@
+name: Check catalogue links
+on:
+  schedule:
+    - cron: '17 6 * * 1'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['docs/data.json', 'tests/check_links.py', '.github/workflows/links.yml']
+permissions:
+  contents: read
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tests/check_links.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: catalogue-link-report
+          path: link-report.json

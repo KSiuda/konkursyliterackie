@@ -6,6 +6,7 @@ on:
     paths:
       - "docs/**"
       - ".github/workflows/pages.yml"
+      - "tests/**"
   workflow_dispatch:
 
 permissions:
@@ -46,6 +47,12 @@ jobs:
               assert (Path('docs') / path).is_file(), f'Missing {path}'
           print(f'Validated {len(entries)} catalogue entries')
           PY
+
+      - name: Run JavaScript regression tests
+        run: |
+          node --check docs/app.js
+          node --check docs/core.js
+          node tests/catalogue.test.cjs
 
       - name: Configure Pages
         uses: actions/configure-pages@v5

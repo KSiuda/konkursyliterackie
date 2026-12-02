@@ -3,13 +3,15 @@
   'use strict';
 
   const $ = (id) => document.getElementById(id);
+  const C = window.OazaCore;
   const controls = {
     search: $('search-input'), genre: $('genre-filter'), type: $('type-filter'),
     prize: $('prize-filter'), date: $('date-filter'), fee: $('fee-filter'),
-    lang: $('lang-filter'), sort: $('sort-filter'), expired: $('show-expired'),
-    favorites: $('only-favorites'),
+    lang: $('lang-filter'), sort: $('sort-filter'), status: $('status-filter'),
+    favorites: $('only-favorites'), newOnly: $('new-only'), stage: $('stage-filter'), form: $('form-filter'), method: $('method-filter'), ai: $('ai-filter'), debut: $('debut-filter'),
   };
-  const state = { category: 'Wszystkie', entries: [], favorites: new Set() };
+  const state = { category: 'Wszystkie', entries: [], favorites: new Set(), organizer: Object.create(null), view:'list', month:C.today().slice(0,7), day:null };
+  const stageNames={plan:'Planuję',writing:'Piszę',sent:'Wysłane',waiting:'Czekam na wynik',done:'Zakończone'};
   const dialog = $('detail-dialog');
   const toast = $('toast');
   let toastTimer;
@@ -17,21 +19,11 @@
   const h = (v) => String(v ?? '').replace(/[&<>"']/g, (ch) => ({
     '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;',
   })[ch]);
-  const norm = (v) => String(v ?? '').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLocaleLowerCase('pl');
-  const ymdToday = () => {
-    const d = new Date();
-    return [d.getFullYear(), String(d.getMonth()+1).padStart(2,'0'), String(d.getDate()).padStart(2,'0')].join('-');
-  };
-  const dateDays = (value) => {
-    if (!value) return Infinity;
-    const [y,m,d] = value.split('-').map(Number);
-    const t = new Date();
-    return Math.round((Date.UTC(y,m-1,d)-Date.UTC(t.getFullYear(),t.getMonth(),t.getDate()))/86400000);
-  };
+  const norm=C.norm, ymdToday=C.today, dateDays=value=>C.days(value,C.today());
   const dateText = (value) => !value ? 'Bez terminu' : new Intl.DateTimeFormat('pl-PL', {day:'numeric',month:'short',year:'numeric',timeZone:'UTC'}).format(new Date(value+'T12:00:00Z'));
   const cashText = (entry) => entry.prize;
-  const isExpired = (e) => Boolean(e.deadline && e.deadline < ymdToday());
-  const isUpcoming = (e) => Boolean(!isExpired(e) && e.startDate && e.startDate > ymdToday());
+  const isExpired=e=>C.status(e,ymdToday())==='closed';
+  const isUpcoming=e=>C.status(e,ymdToday())==='upcoming';
 
   function renderHeroStats() {
     const closed = state.entries.filter(isExpired).length;
@@ -40,7 +32,7 @@
     $('open-hero').textContent = String(state.entries.length - closed - upcoming);
     $('closed-hero').textContent = String(closed);
     $('upcoming-hero').textContent = String(upcoming);
-    $('upcoming-hero-wrap').hidden = upcoming === 0;
+    for(const b of document.querySelectorAll('[data-status]')) b.setAttribute('aria-pressed',String(b.dataset.status===controls.status.value));
   }
 
   function announcement(msg) {
@@ -83,6 +75,8 @@
     const status=statusOf(e);
     const tags=[...e.categories.map(c=>`<span class="tag">${h(c)}</span>`),
       ...e.genres.slice(0,3).map(g=>`<span class="tag genre">${h(g)}</span>`),
+      ...(C.isNew(e,ymdToday()) ? ['<span class="tag new-tag">Nowe</span>'] : []),
+      ...(state.organizer[e.id]?.stage ? ['<span class="tag progress-tag">'+h(stageNames[state.organizer[e.id].stage])+'</span>'] : []),
       ...(e.conditional ? ['<span class="tag conditional">Dodatkowy warunek</span>'] : []),
       ...(e.language==='angielski' ? ['<span class="tag english">EN</span>'] : []),
       ...(e.type!=='Konkurs' ? [`<span class="tag type">${h(e.type)}</span>`] : [])].join('');
@@ -94,65 +88,47 @@
       </div>
       <div class="entry-date-col"><div class="date-block"><span class="entry-date">${h(dateText(e.deadline))}</span><span class="date-status ${status.css}">${h(status.label)}</span></div></div>
       <div class="entry-prize-col"><div class="prize-text">${h(cashText(e))}</div><div class="entry-fee">${h(feeText(e))}</div></div>
-      <button class="round-arrow" data-open="${h(e.id)}" aria-label="Zobacz: ${h(e.title)}" title="Zobacz szczegóły">›</button>
+      <div class="entry-actions"><button type="button" class="round-arrow favorite-star" data-favorite="${h(e.id)}" aria-pressed="${state.favorites.has(e.id)}" aria-label="Zapisz lub usuń z zapisanych: ${h(e.title)}">${state.favorites.has(e.id)?'★':'☆'}</button><button class="round-arrow" data-open="${h(e.id)}" aria-label="Zobacz: ${h(e.title)}" title="Zobacz szczegóły">›</button></div>
     </article>`;
   }
 
-  function collectFilters() {
-    return {
-      q:controls.search.value.trim(),c:state.category,g:controls.genre.value,
-      t:controls.type.value,p:controls.prize.value,d:controls.date.value,
-      f:controls.fee.value,l:controls.lang.value,s:controls.sort.value,
-      x:controls.expired.checked?'1':'',fav:controls.favorites.checked?'1':'',
-    };
+  function collectFilters(){
+    const f={category:state.category};for(const [k,c] of Object.entries(controls))f[k==='search'?'q':k==='favorites'?'fav':k]=c.type==='checkbox'?c.checked:c.value;
+    return f;
   }
-
-  function filtered() {
-    const f=collectFilters();
-    const q=norm(f.q);
-    const result=state.entries.filter((e) => {
-      if (!controls.expired.checked && isExpired(e)) return false;
-      if (controls.favorites.checked && !state.favorites.has(e.id)) return false;
-      if (state.category!=='Wszystkie' && !e.categories.includes(state.category)) return false;
-      if (f.g && !e.genres.includes(f.g)) return false;
-      if (f.t && e.type!==f.t) return false;
-      if (f.f && e.feeClass!==f.f) return false;
-      if (f.l && !e.language.includes(f.l)) return false;
-      if (f.p) {
-        if(f.p.startsWith('pln')) {
-          if ((e.topCashPln??0) < Number(f.p.slice(3))) return false;
-        } else if (!e.prizeTypes.includes(f.p)) return false;
-      }
-      if (f.d) {
-        const days=dateDays(e.deadline);
-        if(f.d==='none' && e.deadline) return false;
-        if(f.d==='week' && !(days>=0 && days<=7)) return false;
-        if(f.d==='month' && !(days>=0 && days<=30)) return false;
-      }
-      if(q) {
-        const haystack=norm([e.title,e.summary,e.length,e.format,e.rules,e.eligibility,e.submission,e.prize,e.fee,...e.categories,...e.genres,e.type,e.language].join(' '));
-        if(!haystack.includes(q)) return false;
-      }
-      return true;
-    });
-    const byDate=(e)=> e.deadline?e.deadline:'9999-12-31';
-    if(f.s==='later') result.sort((a,b)=>{
-      if(!a.deadline) return b.deadline?1:0;
-      if(!b.deadline) return -1;
-      return byDate(b).localeCompare(byDate(a))||a.title.localeCompare(b.title,'pl');
-    });
-    else if(f.s==='prize') result.sort((a,b)=>(b.topCashPln??-1)-(a.topCashPln??-1)||byDate(a).localeCompare(byDate(b)));
-    else if(f.s==='alpha') result.sort((a,b)=>a.title.localeCompare(b.title,'pl'));
-    else result.sort((a,b)=>byDate(a).localeCompare(byDate(b))||a.title.localeCompare(b.title,'pl'));
-    return result;
+  function filtered(){return C.filter(state.entries,collectFilters(),ymdToday(),state);}
+  function save(key,value){try{localStorage.setItem(key,JSON.stringify(value));return true;}catch{announcement('Przeglądarka nie pozwala zapisać danych lokalnie.');return false;}}
+  function toggleFavorite(id){if(state.favorites.has(id))state.favorites.delete(id);else state.favorites.add(id);save('oaza-literary-favorites',[...state.favorites]);render();}
+  function setStatus(v){controls.status.value=C.statuses.includes(v)?v:'open';render();}
+  function downloadIcs(items){const dated=items.filter(e=>C.validDate(e.deadline));if(!dated.length){announcement('Brak terminów do eksportu.');return;}const url=URL.createObjectURL(new Blob([C.ics(dated)],{type:'text/calendar;charset=utf-8'}));const a=document.createElement('a');a.href=url;a.download='oaza-terminy.ics';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);}
+  function updateOptions(){
+    const candidates=state.entries.filter(e=>controls.status.value==='all'||C.status(e,ymdToday())===controls.status.value);
+    const options={genre:[...new Set(candidates.flatMap(e=>e.genres))],form:[...new Set(candidates.flatMap(e=>e.forms||[]))],method:[...new Set(candidates.flatMap(e=>e.submissionMethods||[]))],ai:[...new Set(candidates.map(e=>e.aiPolicy||'Niepotwierdzone'))],debut:[...new Set(candidates.map(e=>e.debutPolicy||'Niepotwierdzone'))]};
+    for(const [key,values] of Object.entries(options)){const el=controls[key],value=el.value;const label=el.options[0]?.textContent||'Wszystkie';if(value&&!values.includes(value))values.push(value);el.replaceChildren(new Option(label,''),...values.sort((a,b)=>a.localeCompare(b,'pl')).map(v=>new Option(v,v)));el.value=value;}
   }
-
+  function renderCalendar(items){
+    $('calendar-title').textContent=new Intl.DateTimeFormat('pl-PL',{month:'long',year:'numeric',timeZone:'UTC'}).format(new Date(state.month+'-01T12:00:00Z'));
+    const dated=items.filter(e=>e.deadline?.startsWith(state.month));const byDay=new Map();for(const e of dated){if(!byDay.has(e.deadline))byDay.set(e.deadline,[]);byDay.get(e.deadline).push(e);}
+    $('calendar-grid').innerHTML=['Pn','Wt','Śr','Cz','Pt','So','Nd'].map(d=>'<span class="weekday">'+d+'</span>').join('')+C.monthDays(state.month).map(day=>day?'<button type="button" data-day="'+day+'" class="calendar-cell '+(byDay.has(day)?'has-events':'')+'" aria-pressed="'+(state.day===day)+'" aria-label="'+h(dateText(day))+', '+(byDay.get(day)?.length||0)+' terminów"><span>'+Number(day.slice(-2))+'</span>'+(byDay.has(day)?'<small>'+byDay.get(day).length+'</small>':'')+'</button>':'<span class="calendar-blank"></span>').join('');
+    const selected=state.day&&state.day.startsWith(state.month)?byDay.get(state.day)||[]:dated;
+    $('calendar-day').innerHTML='<h4>'+h(state.day?dateText(state.day):'Terminy w tym miesiącu')+'</h4>'+(selected.length?selected.map(e=>'<button type="button" class="calendar-entry" data-open="'+h(e.id)+'">'+h(dateText(e.deadline))+' · '+h(e.title)+'</button>').join(''):'<p>Brak terminów dla tego widoku.</p>');
+    $('calendar-undated').textContent='Bez daty końca w aktualnym widoku: '+items.filter(e=>!e.deadline).length+'.';
+  }
   function render() {
+    updateOptions();
+    renderHeroStats();
     const items=filtered();
     $('entries').innerHTML=items.map(rowMarkup).join('');
     $('entries').setAttribute('aria-busy','false');
-    $('entries').hidden=!items.length;
-    $('empty-state').hidden=Boolean(items.length);
+    $('entries').hidden=state.view!=='list'||!items.length;
+    $('list-header').hidden=state.view!=='list'||!items.length;
+    $('empty-state').hidden=state.view!=='list'||Boolean(items.length);
+    $('calendar-view').hidden=state.view!=='calendar';
+    if(state.view==='calendar')renderCalendar(items);
+    for(const btn of document.querySelectorAll('[data-view]'))btn.setAttribute('aria-pressed',String(btn.dataset.view===state.view));
+    const count=['genre','type','prize','date','fee','lang','form','method','ai','debut'].filter(k=>controls[k].value).length;
+    $('filter-count').textContent=count?'('+count+')':'';
+    $('count-all').textContent=String(state.entries.filter(e=>controls.status.value==='all'||C.status(e,ymdToday())===controls.status.value).length);
     $('results-count').textContent=String(items.length);
     for(const el of document.querySelectorAll('[data-category]')) {
       const active=el.dataset.category===state.category;
@@ -161,13 +137,12 @@
     }
   }
 
-  function currentURL(extra={}) {
-    const u=new URL(window.location.href);
-    const f={...collectFilters(),...extra};
-    u.search='';
-    Object.entries(f).forEach(([key,val]) => {
-      if(val && val!=='Wszystkie' && !(key==='s' && val==='soon')) u.searchParams.set(key,val);
-    });
+  const queryKeys={q:'q',category:'c',genre:'g',type:'t',prize:'p',date:'d',fee:'f',lang:'l',sort:'s',status:'status',form:'form',method:'method',ai:'ai',debut:'debut',newOnly:'new'};
+  function currentURL(extra={}){
+    const u=new URL(window.location.href),f=collectFilters();u.search='';u.hash='';
+    for(const [k,param] of Object.entries(queryKeys)){const v=f[k];if(v&&v!=='Wszystkie'&&!(k==='sort'&&v==='soon')&&!(k==='status'&&v==='open'))u.searchParams.set(param,v===true?'1':v);}
+    if(state.view==='calendar'){u.searchParams.set('view','calendar');u.searchParams.set('month',state.month);if(state.day)u.searchParams.set('day',state.day);}
+    for(const [k,v] of Object.entries(extra))if(v)u.searchParams.set(k,v);
     return u;
   }
 
@@ -193,8 +168,13 @@
       ${block('Kto może wziąć udział',e.eligibility)}
       ${block('Najważniejsze zasady',e.rules)}
       ${block('Jak i gdzie zgłosić',e.submission)}
+      ${block('Zasady AI',e.aiPolicy||'Niepotwierdzone')}
+      ${block('Dostępność dla debiutantów',e.debutPolicy||'Niepotwierdzone')}
+      ${block('Stan weryfikacji', (e.verificationStatus||'Niepotwierdzone')+(e.lastVerifiedAt?' · '+dateText(e.lastVerifiedAt):''))}
+      <section class="detail-section organizer-panel"><h3>Mój organizer</h3><label>Etap<select id="organizer-stage"><option value="">Bez statusu</option>${Object.entries(stageNames).map(([v,label])=>'<option value="'+v+'" '+(state.organizer[e.id]?.stage===v?'selected':'')+'>'+h(label)+'</option>').join('')}</select></label><label>Notatka (tylko na tym urządzeniu)<textarea id="organizer-note" rows="3" maxlength="2000">${h(state.organizer[e.id]?.note||'')}</textarea></label><button type="button" class="secondary-action" id="save-organizer">Zapisz status i notatkę</button></section>
       <div class="detail-actions">
         ${e.link?`<a href="${h(e.link)}" class="official-link" target="_blank" rel="noopener noreferrer">${linkText}</a>`:''}
+        ${e.deadline?'<button type="button" class="secondary-action" id="detail-ics">Dodaj do kalendarza (.ics)</button>':''}
         <button type="button" class="secondary-action" id="copy-detail">Kopiuj link do wpisu</button>
         <button type="button" class="secondary-action" id="favorite-detail">${state.favorites.has(e.id)?'★ Zapisane':'☆ Zapisz na później'}</button>
       </div>
@@ -209,45 +189,44 @@
     $('detail-content').innerHTML=detailHTML(e);
     if(!dialog.open) dialog.showModal();
     if(history) window.history.replaceState(null,'',currentURL({id:e.id}));
-    $('copy-detail').addEventListener('click',()=>copyLink(currentURL({id:e.id}).toString()));
+    $('copy-detail').addEventListener('click',()=>copyLink(new URL('?id='+encodeURIComponent(e.id),window.location.href).toString()));
     $('favorite-detail').addEventListener('click',()=>{
-      if(state.favorites.has(e.id)) state.favorites.delete(e.id); else state.favorites.add(e.id);
-      try{localStorage.setItem('oaza-literary-favorites',JSON.stringify([...state.favorites]));}catch{}
+      toggleFavorite(e.id);
       $('favorite-detail').textContent=state.favorites.has(e.id)?'★ Zapisane':'☆ Zapisz na później';
-      render();
     });
+    $('detail-ics')?.addEventListener('click',()=>downloadIcs([e]));
+    $('save-organizer').addEventListener('click',()=>{const stage=$('organizer-stage').value,note=$('organizer-note').value.trim();if(stage||note)state.organizer[e.id]={stage:stage||'plan',note};else delete state.organizer[e.id];if(save('oaza-literary-organizer',state.organizer))announcement('Zapisano w organizerze.');render();});
   }
 
   function clearDetailURL() {
     if(new URL(location.href).searchParams.has('id')) window.history.replaceState(null,'',currentURL());
   }
 
-  function reset() {
-    state.category='Wszystkie';
-    controls.search.value='';
-    for(const key of ['genre','type','prize','date','fee','lang']) controls[key].value='';
-    controls.sort.value='soon';controls.expired.checked=false;controls.favorites.checked=false;
-    render();window.history.replaceState(null,'',currentURL());
-  }
-
-  function restoreQuery() {
+  function reset(){state.category='Wszystkie';state.day=null;for(const [key,c] of Object.entries(controls)){if(c.type==='checkbox')c.checked=false;else c.value=key==='sort'?'soon':key==='status'?'open':'';}render();window.history.replaceState(null,'',currentURL());}
+  function restoreQuery(){
     const p=new URL(location.href).searchParams;
-    state.category=['Proza','Poezja','Inne'].includes(p.get('c'))?p.get('c'):'Wszystkie';
-    controls.search.value=p.get('q')||'';
-    for(const [key,short] of [['genre','g'],['type','t'],['prize','p'],['date','d'],['fee','f'],['lang','l'],['sort','s']]) {
-      if(p.get(short) && [...controls[key].options].some(o=>o.value===p.get(short))) controls[key].value=p.get(short);
-    }
-    controls.expired.checked=p.get('x')==='1';controls.favorites.checked=p.get('fav')==='1';
+    if(['Proza','Poezja','Inne'].includes(p.get('c')))state.category=p.get('c');
+    controls.status.value=C.statuses.includes(p.get('status'))?p.get('status'):p.get('x')==='1'?'all':'open';
+    updateOptions();
+    for(const [k,param] of Object.entries(queryKeys)){const el=k==='q'?controls.search:controls[k];if(!el||k==='status')continue;const v=p.get(param);if(el.type==='checkbox')el.checked=v==='1';else if(v!==null&&(k==='q'||[...el.options].some(o=>o.value===v)))el.value=v;}
+    if(p.get('fav')==='1')controls.favorites.checked=true;
+    if(p.get('view')==='calendar'){state.view='calendar';const m=p.get('month');if(m&&C.validDate(m+'-01'))state.month=m;const day=p.get('day');if(C.validDate(day)&&day.startsWith(state.month))state.day=day;}
     return p.get('id');
   }
-
   function initEvents() {
     for(const btn of document.querySelectorAll('[data-category]')) btn.addEventListener('click',()=>{state.category=btn.dataset.category;render();});
     for(const c of Object.values(controls)) c.addEventListener(c.type==='search'?'input':'change',render);
     $('clear-filters').addEventListener('click',reset);
     $('empty-reset').addEventListener('click',reset);
     $('share-filters').addEventListener('click',()=>copyLink(currentURL().toString()));
-    $('entries').addEventListener('click',(evt)=>{const target=evt.target.closest('[data-open]');if(target) openDetail(target.dataset.open);});
+    $('entries').addEventListener('click',(evt)=>{const favorite=evt.target.closest('[data-favorite]');if(favorite){toggleFavorite(favorite.dataset.favorite);const button=document.querySelector('[data-favorite="'+favorite.dataset.favorite+'"]');button?.focus();return;}const target=evt.target.closest('[data-open]');if(target)openDetail(target.dataset.open);});
+    for(const btn of document.querySelectorAll('[data-status]'))btn.addEventListener('click',()=>{setStatus(btn.dataset.status);$('results').scrollIntoView({block:'start'});});
+    for(const btn of document.querySelectorAll('[data-view]'))btn.addEventListener('click',()=>{state.view=btn.dataset.view;render();});
+    $('filter-toggle').addEventListener('click',()=>{const expanded=$('filter-toggle').getAttribute('aria-expanded')!=='true';$('filter-toggle').setAttribute('aria-expanded',String(expanded));$('extra-filters').classList.toggle('expanded',expanded);});
+    $('export-ics').addEventListener('click',()=>downloadIcs(filtered()));
+    for(const [id,step] of [['prev-month',-1],['next-month',1]])$(id).addEventListener('click',()=>{state.month=C.shiftMonth(state.month,step);state.day=null;render();});
+    $('calendar-grid').addEventListener('click',evt=>{const btn=evt.target.closest('[data-day]');if(btn){state.day=state.day===btn.dataset.day?null:btn.dataset.day;render();}});
+    $('calendar-day').addEventListener('click',evt=>{const btn=evt.target.closest('[data-open]');if(btn)openDetail(btn.dataset.open);});
     $('close-detail').addEventListener('click',()=>dialog.close());
     dialog.addEventListener('click',(evt)=>{if(evt.target===dialog) dialog.close();});
     dialog.addEventListener('close',clearDetailURL);
@@ -273,8 +252,9 @@
           : 'Nie podano';
       }
       try {const saved=JSON.parse(localStorage.getItem('oaza-literary-favorites')||'[]');state.favorites=new Set(Array.isArray(saved)?saved:[]);}catch{}
-      const genres=[...new Set(state.entries.flatMap(e=>e.genres))].sort((a,b)=>a.localeCompare(b,'pl'));
-      for(const genre of genres) {const opt=document.createElement('option');opt.value=genre;opt.textContent=genre;controls.genre.appendChild(opt);}
+      try{const saved=JSON.parse(localStorage.getItem('oaza-literary-organizer')||'{}');if(saved&&typeof saved==='object'&&!Array.isArray(saved))for(const e of state.entries){const v=saved[e.id];if(v&&C.stages.includes(v.stage))state.organizer[e.id]={stage:v.stage,note:typeof v.note==='string'?v.note.slice(0,2000):''};}}catch{}
+      $('history-list').innerHTML=(data.history||[]).slice().sort((a,b)=>b.date.localeCompare(a.date)).map(x=>'<p><strong>'+h(dateText(x.date))+'</strong> · '+h(x.description)+'</p>').join('')||'<p>Brak zapisanej historii.</p>';
+      updateOptions();
       renderHeroStats();
       let lastStatsDay = ymdToday();
       const refreshDay = () => {
@@ -290,7 +270,7 @@
       initEvents();
       const detailId=restoreQuery();
       render();
-      if(detailId) openDetail(detailId,{history:false});
+      if(detailId) {if(state.entries.some(e=>e.id===detailId))openDetail(detailId,{history:false});else announcement('Nie znaleziono tego ogłoszenia.');}
     } catch(err) {
       $('entries').setAttribute('aria-busy','false');
       $('entries').innerHTML='<div class="empty-state"><h3>Nie udało się załadować listy</h3><p>Odśwież stronę i spróbuj ponownie.</p></div>';

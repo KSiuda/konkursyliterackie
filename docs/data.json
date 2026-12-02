@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-02",
-  "notice": "Aktualizacja: 2 grudnia 2026. Dodano nowe nabory i zweryfikowano wybrane trwające. Zakończone konkursy pozostają w archiwum (filtr „Pokaż po terminie”). Przed wysłaniem sprawdź aktualny regulamin i termin.",
+  "notice": "Data aktualizacji katalogu nie oznacza ponownej weryfikacji każdego regulaminu. Przed wysłaniem tekstu sprawdź źródło.",
   "entries": [
     {
       "id": "k01",
@@ -19,8 +19,8 @@
       "summary": "Opowiadanie z lokalnym tłem raciborskim i dowolną konwencją literacką.",
       "length": "Jeden utwór dowolnego gatunku, 5–10 stron. Akcja na terenie powiatu raciborskiego. Hasło „Tam, gdzie zaczyna się opowieść”.",
       "format": "Proza",
-      "submission": "Dziś musi dotrzeć papier (3 egz.) oraz DOC/DOCX na konkursy@biblrac.pl. Anonimowy adres nadawcy, godło i osobna koperta z formularzem.",
-      "eligibility": "Kategoria dorosłych. Można mieszkać we Wrocławiu.",
+      "submission": "Do 6.11.2026 musi dotrzeć papier (3 egz.) oraz DOC/DOCX na konkursy@biblrac.pl. Anonimowy adres nadawcy, godło i osobna koperta z formularzem.",
+      "eligibility": "Kategoria dorosłych.",
       "fee": null,
       "feeClass": "niepotwierdzone",
       "prize": "Nagrody rzeczowe, m.in. czytniki.",
@@ -33,7 +33,22 @@
       "linkType": "organizator",
       "otherLinks": [
         "https://www.biblrac.pl/pl/site/wydarzenie/4205-ogolnopolski-konkurs-literacki----raciborz-proza-zaczarowany---tam--gdzie-zaczyna-sie-opowiesc---.html"
-      ]
+      ],
+      "addedAt": "2026-11-06",
+      "lastVerifiedAt": null,
+      "verificationStatus": "brak osobnej daty weryfikacji",
+      "forms": [
+        "Inne"
+      ],
+      "submissionMethods": [
+        "E-mail",
+        "Poczta / kurier"
+      ],
+      "aiPolicy": "Niepotwierdzone",
+      "debutPolicy": "Niepotwierdzone",
+      "deadlineType": "Wpływ do organizatora",
+      "maxCharacters": null,
+      "startDate": null
     },
     {
       "id": "k02",
@@ -51,7 +66,7 @@
       "summary": "Ogólnopolski konkurs na trzy niepublikowane wiersze.",
       "length": "Dokładnie 3 wiersze. Temat dowolny, mile widziane związki z ziemią łosicką.",
       "format": "Poezja",
-      "submission": "Do Łosickiego Domu Kultury musi dziś dotrzeć komplet: po 4 wydruki wiersza, godło i formularz w osobnej kopercie.",
+      "submission": "Do Łosickiego Domu Kultury musi dotrzeć do 6.11.2026 komplet: po 4 wydruki wiersza, godło i formularz w osobnej kopercie.",
       "eligibility": "18+ z całej Polski. Ograniczenie terytorialne dotyczy kategorii szkolnej.",
       "fee": "0 zł",
       "feeClass": "bezpłatne",
@@ -66,7 +81,21 @@
       "otherLinks": [
         "https://losice.info/artykul/najblizej-stad-do-wiersza-n2497993",
         "https://echokatolickie.pl/blog/2026/10/16/jubileuszowa-edycja-konkurs/"
-      ]
+      ],
+      "addedAt": "2026-11-06",
+      "lastVerifiedAt": null,
+      "verificationStatus": "brak osobnej daty weryfikacji",
+      "forms": [
+        "Wiersz"
+      ],
+      "submissionMethods": [
+        "Poczta / kurier"
+      ],
+      "aiPolicy": "Niepotwierdzone",
+      "debutPolicy": "Niepotwierdzone",
+      "deadlineType": "Wpływ do organizatora",
+      "maxCharacters": null,
+      "startDate": null
     },
     {
       "id": "k03",
@@ -98,7 +127,21 @@
       "linkType": "organizator",
       "otherLinks": [
         "https://bibliotekarzlubuski.pl/index.php?Itemid=62&catid=56&id=3280%3Aogolnopolski-konkurs-poetycki-liryczny-swiebodzin-2026&option=com_content&view=article"
-      ]
+      ],
+      "addedAt": "2026-11-06",
+      "lastVerifiedAt": null,
+      "verificationStatus": "brak osobnej daty weryfikacji",
+      "forms": [
+        "Wiersz"
+      ],
+      "submissionMethods": [
+        "Poczta / kurier"
+      ],
+      "aiPolicy": "Zakaz generowania tekstu",
+      "debutPolicy": "Niepotwierdzone",
+      "deadlineType": null,
+      "maxCharacters": null,
+      "startDate": null
     },
     {
       "id": "k04",
@@ -131,7 +174,21 @@
       "linkType": "organizator",
       "otherLinks": [
         "https://mors.ug.edu.pl/2026/09/08/nagraj-swoj-swiat-konkurs-im-jerzego-tuszewskiego/"
-      ]
+      ],
+      "addedAt": "2026-11-06",
+      "lastVerifiedAt": null,
+      "verificationStatus": "brak osobnej daty weryfikacji",
+      "forms": [
+        "Inne"
+      ],
+      "submissionMethods": [
+        "Formularz online"
+      ],
+      "aiPolicy": "Niepotwierdzone",
+      "debutPolicy": "Niepotwierdzone",
+      "deadlineType": null,
+      "maxCharacters": null,
+      "startDate": null
     },
     {
       "id": "k05",
@@ -161,7 +218,21 @@
       "rules": "Wiersze niepublikowane, nienagrodzone i niewyróżnione. Zakaz utworów wygenerowanych w części lub całości przez AI.",
       "link": "https://ksiaznica.torun.pl/aktualnosci/3565-i-ogolnopolski-konkurs-literacki-sol-poezji.html",
       "linkType": "organizator",
-      "otherLinks": []
+      "otherLinks": [],
+      "addedAt": "2026-11-06",
+      "lastVerifiedAt": null,
+      "verificationStatus": "brak osobnej daty weryfikacji",
+      "forms": [
+        "Wiersz"
+      ],
+      "submissionMethods": [
+        "E-mail"
+      ],
+      "aiPolicy": "Zakaz generowania tekstu",
+      "debutPolicy": "Niepotwierdzone",
+      "deadlineType": null,
+      "maxCharacters": null,
+      "startDate": null
     },
     {
       "id": "k06",
@@ -196,7 +267,24 @@
       "linkType": "organizator",
       "otherLinks": [
         "https://www.instytutstratwojennych.pl/sites/default/files/2026/08/682/Regulamin__Dawaj%20Czasy_Wroc%C5%82aw.pdf"
-      ]
+      ],
+      "addedAt": "2026-11-06",
+      "lastVerifiedAt": null,
+      "verificationStatus": "brak osobnej daty weryfikacji",
+      "forms": [
+        "Opowiadanie",
+        "Esej / reportaż"
+      ],
+      "submissionMethods": [
+        "E-mail",
+        "Poczta / kurier",
+        "Osobiście"
+      ],
+      "aiPolicy": "Zakaz generowania tekstu",
+      "debutPolicy": "Niepotwierdzone",
+      "deadlineType": "Wpływ do organizatora",
+      "maxCharacters": null,
+      "startDate": null
     },
     {
       "id": "k07",
@@ -226,7 +314,21 @@
       "rules": "Bez wcześniejszej publikacji, również internetowej, i bez wcześniejszych nagród.",
       "link": "https://kok.krotoszyn.pl/aktualnosc-49074-35_ogolnopolski_turniej_poetycki.html",
       "linkType": "organizator",
-      "otherLinks": []
+      "otherLinks": [],
+      "addedAt": "2026-11-06",
+      "lastVerifiedAt": null,
+      "verificationStatus": "brak osobnej daty weryfikacji",
+      "forms": [
+        "Wiersz"
+      ],
+      "submissionMethods": [
+        "Poczta / kurier"
+      ],
+      "aiPolicy": "Niepotwierdzone",
+      "debutPolicy": "Niepotwierdzone",
+      "deadlineType": "Wpływ do organizatora",
+      "maxCharacters": null,
+      "startDate": null
     },
     {
       "id": "k08",
@@ -256,7 +358,22 @@
       "rules": "Ogłoszenie podaje zasady dołączenia danych autora i kontakt do biblioteki.",
       "link": "https://rabka.pl/aktualnosci/napisz-list-do-swietego-mikolaja-rusza-xxii-ogolnopolski-konkurs-literacki-w-rabce-zdroju.html",
       "linkType": "organizator",
-      "otherLinks": []
+      "otherLinks": [],
+      "addedAt": "2026-11-06",
+      "lastVerifiedAt": null,
+      "verificationStatus": "brak osobnej daty weryfikacji",
+      "forms": [
+        "Inne"
+      ],
+      "submissionMethods": [
+        "E-mail",
+        "Poczta / kurier"
+      ],
+      "aiPolicy": "Niepotwierdzone",
+      "debutPolicy": "Niepotwierdzone",
+      "deadlineType": null,
+      "maxCharacters": null,
+      "startDate": null
     },
     {
       "id": "k09",
@@ -291,7 +408,21 @@
       "linkType": "organizator",
       "otherLinks": [
         "https://calapolskaczytadzieciom.pl/konkurs-astrid-lindgren/"
-      ]
+      ],
+      "addedAt": "2026-11-06",
+      "lastVerifiedAt": null,
+      "verificationStatus": "brak osobnej daty weryfikacji",
+      "forms": [
+        "Powieść / książka"
+      ],
+      "submissionMethods": [
+        "Poczta / kurier"
+      ],
+      "aiPolicy": "Zakaz generowania tekstu",
+      "debutPolicy": "Dopuszcza debiutantów",
+      "deadlineType": "Stempel pocztowy",
+      "maxCharacters": null,
+      "startDate": null
     },
     {
       "id": "k10",
@@ -311,7 +442,7 @@
       "length": "Opowiadanie pod wskazanym tytułem o rodzinnych zwyczajach świątecznych. Do 4 stron A4. Zdjęcia i ilustracje są dobrowolne.",
       "format": "Proza wspomnieniowa",
       "submission": "E-mail na kzborowska@wbp.wroc.pl, poczta lub osobiście w bibliotece przy Rynku 58 we Wrocławiu. Podaj nazwisko i kontakt.",
-      "eligibility": "Dorosły mieszkaniec Dolnego Śląska. Wrocław spełnia wymóg.",
+      "eligibility": "Dorosły mieszkaniec Dolnego Śląska.",
       "fee": "0 zł",
       "feeClass": "bezpłatne",
       "prize": "Nagrody rzeczowe i publikacja wybranych tekstów.",
@@ -323,7 +454,23 @@
       "rules": "Można oddać tekst także na portierni biblioteki.",
       "link": "https://rynek58.pl/tradycje-bozonarodzeniowe/",
       "linkType": "organizator",
-      "otherLinks": []
+      "otherLinks": [],
+      "addedAt": "2026-11-06",
+      "lastVerifiedAt": null,
+      "verificationStatus": "brak osobnej daty weryfikacji",
+      "forms": [
+        "Opowiadanie"
+      ],
+      "submissionMethods": [
+        "E-mail",
+        "Poczta / kurier",
+        "Osobiście"
+      ],
+      "aiPolicy": "Niepotwierdzone",
+      "debutPolicy": "Niepotwierdzone",
+      "deadlineType": null,
+      "maxCharacters": null,
+      "startDate": null
     },
     {
       "id": "k11",
@@ -354,7 +501,21 @@
       "rules": "Ogłoszenie organizatora zaprasza do udziału w przedziale wiekowym. Formularze podlinkowano pod ogłoszeniem.",
       "link": "https://bjdm.eu/sztuczna-inteligencja-ludzka-rozwaga/",
       "linkType": "organizator",
-      "otherLinks": []
+      "otherLinks": [],
+      "addedAt": "2026-11-06",
+      "lastVerifiedAt": null,
+      "verificationStatus": "brak osobnej daty weryfikacji",
+      "forms": [
+        "Esej / reportaż"
+      ],
+      "submissionMethods": [
+        "E-mail"
+      ],
+      "aiPolicy": "Niepotwierdzone",
+      "debutPolicy": "Niepotwierdzone",
+      "deadlineType": null,
+      "maxCharacters": null,
+      "startDate": null
     },
     {
       "id": "k12",
@@ -389,7 +550,24 @@
       "linkType": "organizator",
       "otherLinks": [
         "https://www.dkwitosa.pl/aktualnosci/index/Konkurs-Dawaj-czasy-Armia-Czerwona-na-ziemiach-polskich-19451947-poswiecony-doswiadczeniom-mieszkancow-Gornego-Slaska/idn%3A131"
-      ]
+      ],
+      "addedAt": "2026-11-06",
+      "lastVerifiedAt": null,
+      "verificationStatus": "brak osobnej daty weryfikacji",
+      "forms": [
+        "Opowiadanie",
+        "Esej / reportaż"
+      ],
+      "submissionMethods": [
+        "E-mail",
+        "Poczta / kurier",
+        "Osobiście"
+      ],
+      "aiPolicy": "Niepotwierdzone",
+      "debutPolicy": "Niepotwierdzone",
+      "deadlineType": null,
+      "maxCharacters": null,
+      "startDate": null
     },
     {
       "id": "k13",
@@ -421,7 +599,21 @@
       "linkType": "organizator",
       "otherLinks": [
         "https://klubskolwin.pl/index.php/2026/07/16/konkurs-poetycki-refleksy/"
-      ]
+      ],
+      "addedAt": "2026-11-06",
+      "lastVerifiedAt": null,
+      "verificationStatus": "brak osobnej daty weryfikacji",
+      "forms": [
+        "Wiersz"
+      ],
+      "submissionMethods": [
+        "Poczta / kurier"
+      ],
+      "aiPolicy": "Niepotwierdzone",
+      "debutPolicy": "Niepotwierdzone",
+      "deadlineType": "Stempel pocztowy",
+      "maxCharacters": null,
+      "startDate": null
     },
     {
       "id": "k14",
@@ -451,7 +643,21 @@
       "rules": "Praca dotąd niepublikowana i nienagradzana.",
       "link": "https://sok.com.pl/wydarzenie/ogolnopolski-konkurs-wiersza-obrazkowego-2026/",
       "linkType": "organizator",
-      "otherLinks": []
+      "otherLinks": [],
+      "addedAt": "2026-11-06",
+      "lastVerifiedAt": null,
+      "verificationStatus": "brak osobnej daty weryfikacji",
+      "forms": [
+        "Wiersz"
+      ],
+      "submissionMethods": [
+        "E-mail"
+      ],
+      "aiPolicy": "Niepotwierdzone",
+      "debutPolicy": "Niepotwierdzone",
+      "deadlineType": null,
+      "maxCharacters": null,
+      "startDate": null
     },
     {
       "id": "k15",
@@ -482,7 +688,21 @@
       "rules": "Rozstrzygają oceny czytelników. Praca staje się publicznie dostępna przy zgłoszeniu. Cotygodniowy temat na stronie jest osobnym wyzwaniem.",
       "link": "https://www.quku.org/konkursy/",
       "linkType": "organizator",
-      "otherLinks": []
+      "otherLinks": [],
+      "addedAt": "2026-11-06",
+      "lastVerifiedAt": null,
+      "verificationStatus": "brak osobnej daty weryfikacji",
+      "forms": [
+        "Opowiadanie"
+      ],
+      "submissionMethods": [
+        "Formularz online"
+      ],
+      "aiPolicy": "Niepotwierdzone",
+      "debutPolicy": "Dopuszcza debiutantów",
+      "deadlineType": null,
+      "maxCharacters": null,
+      "startDate": null
     },
     {
       "id": "k16",
@@ -517,7 +737,21 @@
       "linkType": "organizator",
       "otherLinks": [
         "https://pokis.pl/aktualnosci/1677-vii-edycja-ogolnopolskiego-konkursu-na-opowiadanie-fantastycznonaukowe-ad-infinitum"
-      ]
+      ],
+      "addedAt": "2026-11-06",
+      "lastVerifiedAt": null,
+      "verificationStatus": "brak osobnej daty weryfikacji",
+      "forms": [
+        "Opowiadanie"
+      ],
+      "submissionMethods": [
+        "E-mail"
+      ],
+      "aiPolicy": "Zakaz generowania tekstu",
+      "debutPolicy": "Niepotwierdzone",
+      "deadlineType": null,
+      "maxCharacters": 20000,
+      "startDate": null
     },
     {
       "id": "k17",
@@ -550,7 +784,22 @@
       "linkType": "organizator",
       "otherLinks": [
         "https://www.starostwo.lezajsk.pl/muzeum-ziemi-lezajskiej-zaprasza-do-udzialu-w-miedzynarodowym-konkursie-poetyckim-wrzeciono-2027/"
-      ]
+      ],
+      "addedAt": "2026-11-06",
+      "lastVerifiedAt": null,
+      "verificationStatus": "brak osobnej daty weryfikacji",
+      "forms": [
+        "Wiersz"
+      ],
+      "submissionMethods": [
+        "E-mail",
+        "Poczta / kurier"
+      ],
+      "aiPolicy": "Niepotwierdzone",
+      "debutPolicy": "Niepotwierdzone",
+      "deadlineType": null,
+      "maxCharacters": null,
+      "startDate": null
     },
     {
       "id": "k18",
@@ -580,7 +829,21 @@
       "rules": "Publikacja jest jawna. Warunek nowości tekstu odnosi się do ogłoszenia edycji.",
       "link": "https://opowiadania.pl/konkursy/najlepszy-wiersz-edycja-i/regulamin",
       "linkType": "organizator",
-      "otherLinks": []
+      "otherLinks": [],
+      "addedAt": "2026-11-06",
+      "lastVerifiedAt": null,
+      "verificationStatus": "brak osobnej daty weryfikacji",
+      "forms": [
+        "Wiersz"
+      ],
+      "submissionMethods": [
+        "Formularz online"
+      ],
+      "aiPolicy": "Niepotwierdzone",
+      "debutPolicy": "Niepotwierdzone",
+      "deadlineType": null,
+      "maxCharacters": null,
+      "startDate": null
     },
     {
       "id": "k19",
@@ -601,7 +864,7 @@
       "length": "3 wiersze lub 1 proza do 15 stron, również fragment dłuższego utworu. Temat dowolny. TNR 14, interlinia 1,5.",
       "format": "Proza / poezja",
       "submission": "E-mail na mdurman@charsznica.pl, osobiście lub poczta (liczy się stempel). Tekst podpisany imieniem i nazwiskiem.",
-      "eligibility": "Tworzący po polsku. Twoja kategoria 21–59 lat.",
+      "eligibility": "Tworzący po polsku; jedna z kategorii wiekowych to 21–59 lat.",
       "fee": null,
       "feeClass": "niepotwierdzone",
       "prize": "Nagrody, wyróżnienia i dyplomy, bez określonej kwoty.",
@@ -612,7 +875,24 @@
       "rules": "Tekst niepublikowany drukiem i nienagrodzony. Samo wcześniejsze wysłanie utworu na inny konkurs nie jest wymienione jako przeszkoda.",
       "link": "https://sites.google.com/view/pieknospadajacychlisci/regulamin",
       "linkType": "organizator",
-      "otherLinks": []
+      "otherLinks": [],
+      "addedAt": "2026-11-06",
+      "lastVerifiedAt": null,
+      "verificationStatus": "brak osobnej daty weryfikacji",
+      "forms": [
+        "Wiersz",
+        "Inne"
+      ],
+      "submissionMethods": [
+        "E-mail",
+        "Poczta / kurier",
+        "Osobiście"
+      ],
+      "aiPolicy": "Niepotwierdzone",
+      "debutPolicy": "Niepotwierdzone",
+      "deadlineType": "Stempel pocztowy",
+      "maxCharacters": null,
+      "startDate": null
     },
     {
       "id": "k20",
@@ -646,7 +926,21 @@
       "linkType": "organizator",
       "otherLinks": [
         "https://www.urania.edu.pl/konkursy/astronomia-jest-kobieta/zasady"
-      ]
+      ],
+      "addedAt": "2026-11-06",
+      "lastVerifiedAt": null,
+      "verificationStatus": "brak osobnej daty weryfikacji",
+      "forms": [
+        "Opowiadanie"
+      ],
+      "submissionMethods": [
+        "E-mail"
+      ],
+      "aiPolicy": "Niepotwierdzone",
+      "debutPolicy": "Dopuszcza debiutantów",
+      "deadlineType": null,
+      "maxCharacters": 15000,
+      "startDate": null
     },
     {
       "id": "k21",
@@ -679,7 +973,22 @@
       "linkType": "organizator",
       "otherLinks": [
         "https://aktualnekonkursy.pl/konkursy-literackie/ad/script-fiesta-2027-konkurs-na-koncepcje-serialu%2C24808"
-      ]
+      ],
+      "addedAt": "2026-11-06",
+      "lastVerifiedAt": null,
+      "verificationStatus": "brak osobnej daty weryfikacji",
+      "forms": [
+        "Scenariusz / dramat",
+        "Konspekt"
+      ],
+      "submissionMethods": [
+        "Formularz online"
+      ],
+      "aiPolicy": "Niepotwierdzone",
+      "debutPolicy": "Dopuszcza debiutantów",
+      "deadlineType": null,
+      "maxCharacters": null,
+      "startDate": null
     },
     {
       "id": "k22",
@@ -715,7 +1024,24 @@
       "rules": "Osobna ścieżka „Pracownie przed debiutem” kosztuje 950 zł, plus dojazd i pobyt. Możliwa bezpośrednia propozycja wydania.",
       "link": "https://www.biuroliterackie.pl/projekty/zadebiutuj-w-2027-roku/",
       "linkType": "organizator",
-      "otherLinks": []
+      "otherLinks": [],
+      "addedAt": "2026-11-06",
+      "lastVerifiedAt": null,
+      "verificationStatus": "brak osobnej daty weryfikacji",
+      "forms": [
+        "Powieść / książka",
+        "Tomik poetycki",
+        "Scenariusz / dramat",
+        "Inne"
+      ],
+      "submissionMethods": [
+        "Formularz online"
+      ],
+      "aiPolicy": "Niepotwierdzone",
+      "debutPolicy": "Dopuszcza debiutantów",
+      "deadlineType": null,
+      "maxCharacters": null,
+      "startDate": null
     },
     {
       "id": "k23",
@@ -748,7 +1074,21 @@
       "linkType": "organizator",
       "otherLinks": [
         "https://rynek-ksiazki.pl/aktualnosci/konkurs-na-opowiadanie-kryminalne-kryminal-do-poznania/"
-      ]
+      ],
+      "addedAt": "2026-11-06",
+      "lastVerifiedAt": null,
+      "verificationStatus": "brak osobnej daty weryfikacji",
+      "forms": [
+        "Opowiadanie"
+      ],
+      "submissionMethods": [
+        "E-mail"
+      ],
+      "aiPolicy": "Niepotwierdzone",
+      "debutPolicy": "Niepotwierdzone",
+      "deadlineType": null,
+      "maxCharacters": 30000,
+      "startDate": null
     },
     {
       "id": "k24",
@@ -781,7 +1121,23 @@
       "linkType": "organizator",
       "otherLinks": [
         "https://mail.aktualnekonkursy.pl/konkursy-literackie/ad/ii-miedzynarodowy-konkurs-literacki-o-laur-tarnowskiej-starowki%2C24816"
-      ]
+      ],
+      "addedAt": "2026-11-06",
+      "lastVerifiedAt": null,
+      "verificationStatus": "brak osobnej daty weryfikacji",
+      "forms": [
+        "Wiersz"
+      ],
+      "submissionMethods": [
+        "E-mail",
+        "Formularz online",
+        "Poczta / kurier"
+      ],
+      "aiPolicy": "Niepotwierdzone",
+      "debutPolicy": "Niepotwierdzone",
+      "deadlineType": null,
+      "maxCharacters": null,
+      "startDate": null
     },
     {
       "id": "k25",
@@ -814,7 +1170,22 @@
       "linkType": "organizator",
       "otherLinks": [
         "https://www.miasto.zgierz.pl/en/node/32686"
-      ]
+      ],
+      "addedAt": "2026-11-06",
+      "lastVerifiedAt": null,
+      "verificationStatus": "brak osobnej daty weryfikacji",
+      "forms": [
+        "Wiersz",
+        "Występ"
+      ],
+      "submissionMethods": [
+        "E-mail"
+      ],
+      "aiPolicy": "Niepotwierdzone",
+      "debutPolicy": "Niepotwierdzone",
+      "deadlineType": null,
+      "maxCharacters": null,
+      "startDate": null
     },
     {
       "id": "k26",
@@ -847,7 +1218,22 @@
       "linkType": "organizator",
       "otherLinks": [
         "https://www.miasto.zgierz.pl/en/node/32686"
-      ]
+      ],
+      "addedAt": "2026-11-06",
+      "lastVerifiedAt": null,
+      "verificationStatus": "brak osobnej daty weryfikacji",
+      "forms": [
+        "Występ",
+        "Inne"
+      ],
+      "submissionMethods": [
+        "E-mail"
+      ],
+      "aiPolicy": "Niepotwierdzone",
+      "debutPolicy": "Niepotwierdzone",
+      "deadlineType": null,
+      "maxCharacters": null,
+      "startDate": null
     },
     {
       "id": "k27",
@@ -879,7 +1265,21 @@
       "rules": "Zasady dopuszczają sarkazm i improwizację. Tematem rund są komplementy.",
       "link": "https://idziemynamiasto.pl/wydarzenia/antybitwa-raperska-powiedz-mi-cos-milego/",
       "linkType": "informacja",
-      "otherLinks": []
+      "otherLinks": [],
+      "addedAt": "2026-11-06",
+      "lastVerifiedAt": null,
+      "verificationStatus": "brak osobnej daty weryfikacji",
+      "forms": [
+        "Występ"
+      ],
+      "submissionMethods": [
+        "E-mail"
+      ],
+      "aiPolicy": "Niepotwierdzone",
+      "debutPolicy": "Niepotwierdzone",
+      "deadlineType": null,
+      "maxCharacters": null,
+      "startDate": null
     },
     {
       "id": "k28",
@@ -912,7 +1312,19 @@
       "linkType": "informacja",
       "otherLinks": [
         "https://idziemynamiasto.pl/slam/"
-      ]
+      ],
+      "addedAt": "2026-11-06",
+      "lastVerifiedAt": null,
+      "verificationStatus": "brak osobnej daty weryfikacji",
+      "forms": [
+        "Występ"
+      ],
+      "submissionMethods": [],
+      "aiPolicy": "Niepotwierdzone",
+      "debutPolicy": "Niepotwierdzone",
+      "deadlineType": null,
+      "maxCharacters": null,
+      "startDate": null
     },
     {
       "id": "k29",
@@ -943,7 +1355,21 @@
       "rules": "13.11 to termin zebrania minimalnej obsady. Nie podano ostatecznej godziny zamknięcia listy.",
       "link": "https://idziemynamiasto.pl/wydarzenia/slam-w-montowni/",
       "linkType": "informacja",
-      "otherLinks": []
+      "otherLinks": [],
+      "addedAt": "2026-11-06",
+      "lastVerifiedAt": null,
+      "verificationStatus": "brak osobnej daty weryfikacji",
+      "forms": [
+        "Występ"
+      ],
+      "submissionMethods": [
+        "Wiadomość prywatna"
+      ],
+      "aiPolicy": "Niepotwierdzone",
+      "debutPolicy": "Niepotwierdzone",
+      "deadlineType": null,
+      "maxCharacters": null,
+      "startDate": null
     },
     {
       "id": "k30",
@@ -974,7 +1400,21 @@
       "rules": "W tabeli podano datę występu. Nie określono wcześniejszej daty granicznej w komunikacie.",
       "link": "https://idziemynamiasto.pl/wydarzenia/54-slam-poetycki-w-zlotym-osle/",
       "linkType": "informacja",
-      "otherLinks": []
+      "otherLinks": [],
+      "addedAt": "2026-11-06",
+      "lastVerifiedAt": null,
+      "verificationStatus": "brak osobnej daty weryfikacji",
+      "forms": [
+        "Występ"
+      ],
+      "submissionMethods": [
+        "E-mail"
+      ],
+      "aiPolicy": "Niepotwierdzone",
+      "debutPolicy": "Niepotwierdzone",
+      "deadlineType": null,
+      "maxCharacters": null,
+      "startDate": null
     },
     {
       "id": "k31",
@@ -1007,7 +1447,23 @@
       "linkType": "informacja",
       "otherLinks": [
         "https://idziemynamiasto.pl/slam/"
-      ]
+      ],
+      "addedAt": "2026-11-06",
+      "lastVerifiedAt": null,
+      "verificationStatus": "brak osobnej daty weryfikacji",
+      "forms": [
+        "Wiersz",
+        "Występ"
+      ],
+      "submissionMethods": [
+        "E-mail",
+        "Osobiście"
+      ],
+      "aiPolicy": "Niepotwierdzone",
+      "debutPolicy": "Dopuszcza debiutantów",
+      "deadlineType": null,
+      "maxCharacters": null,
+      "startDate": null
     },
     {
       "id": "k32",
@@ -1039,7 +1495,22 @@
       "rules": "Formularze i wpłata na miejscu. Organizator: Bytomskie Centrum Kultury.",
       "link": "https://madeinbytom.pl/event/xxx-turniej-jednego-wiersza-im-stanislawa-horaka/",
       "linkType": "informacja",
-      "otherLinks": []
+      "otherLinks": [],
+      "addedAt": "2026-11-06",
+      "lastVerifiedAt": null,
+      "verificationStatus": "brak osobnej daty weryfikacji",
+      "forms": [
+        "Wiersz",
+        "Występ"
+      ],
+      "submissionMethods": [
+        "Osobiście"
+      ],
+      "aiPolicy": "Niepotwierdzone",
+      "debutPolicy": "Niepotwierdzone",
+      "deadlineType": null,
+      "maxCharacters": null,
+      "startDate": null
     },
     {
       "id": "k33",
@@ -1072,7 +1543,22 @@
       "linkType": "organizator",
       "otherLinks": [
         "https://pisarze.pl/2026/10/26/2026-11-20-xv-otwarty-konkurs-poetycki-strachy-sa-wszedzie/"
-      ]
+      ],
+      "addedAt": "2026-11-06",
+      "lastVerifiedAt": null,
+      "verificationStatus": "brak osobnej daty weryfikacji",
+      "forms": [
+        "Wiersz",
+        "Występ"
+      ],
+      "submissionMethods": [
+        "Osobiście"
+      ],
+      "aiPolicy": "Niepotwierdzone",
+      "debutPolicy": "Niepotwierdzone",
+      "deadlineType": null,
+      "maxCharacters": null,
+      "startDate": null
     },
     {
       "id": "k34",
@@ -1103,7 +1589,22 @@
       "rules": "Bez rekwizytów, instrumentów i podkładów. Miejsce: KOSMOS, Lublin.",
       "link": "https://idziemynamiasto.pl/wydarzenia/slam-poetycki-zimowe-poetyczki/",
       "linkType": "informacja",
-      "otherLinks": []
+      "otherLinks": [],
+      "addedAt": "2026-11-06",
+      "lastVerifiedAt": null,
+      "verificationStatus": "brak osobnej daty weryfikacji",
+      "forms": [
+        "Występ"
+      ],
+      "submissionMethods": [
+        "Formularz online",
+        "Osobiście"
+      ],
+      "aiPolicy": "Niepotwierdzone",
+      "debutPolicy": "Niepotwierdzone",
+      "deadlineType": null,
+      "maxCharacters": null,
+      "startDate": null
     },
     {
       "id": "k35",
@@ -1134,7 +1635,22 @@
       "rules": "Zapisy zamykają się z rozpoczęciem wydarzenia.",
       "link": "https://idziemynamiasto.pl/wydarzenia/slam-w-magazynie-kultury-26-11-kolanko-no-6/",
       "linkType": "informacja",
-      "otherLinks": []
+      "otherLinks": [],
+      "addedAt": "2026-11-06",
+      "lastVerifiedAt": null,
+      "verificationStatus": "brak osobnej daty weryfikacji",
+      "forms": [
+        "Występ"
+      ],
+      "submissionMethods": [
+        "Osobiście",
+        "Wiadomość prywatna"
+      ],
+      "aiPolicy": "Niepotwierdzone",
+      "debutPolicy": "Niepotwierdzone",
+      "deadlineType": null,
+      "maxCharacters": null,
+      "startDate": null
     },
     {
       "id": "k36",
@@ -1169,7 +1685,22 @@
       "linkType": "materiały redakcji",
       "otherLinks": [
         "https://komiksopedia.pl/aktualnosc/ruszyl-nabor-do-dziewiatych-warchlakow/"
-      ]
+      ],
+      "addedAt": "2026-11-06",
+      "lastVerifiedAt": null,
+      "verificationStatus": "brak osobnej daty weryfikacji",
+      "forms": [
+        "Opowiadanie",
+        "Inne"
+      ],
+      "submissionMethods": [
+        "E-mail"
+      ],
+      "aiPolicy": "Niepotwierdzone",
+      "debutPolicy": "Niepotwierdzone",
+      "deadlineType": null,
+      "maxCharacters": null,
+      "startDate": null
     },
     {
       "id": "k37",
@@ -1203,7 +1734,21 @@
       "linkType": "organizator",
       "otherLinks": [
         "https://fantazmaty.pl/pisz/nabor-tekstow/zasady-naborow-tekstow/"
-      ]
+      ],
+      "addedAt": "2026-11-06",
+      "lastVerifiedAt": "2026-12-02",
+      "verificationStatus": "sprawdzone",
+      "forms": [
+        "Opowiadanie"
+      ],
+      "submissionMethods": [
+        "Formularz online"
+      ],
+      "aiPolicy": "Zakaz generowania tekstu",
+      "debutPolicy": "Niepotwierdzone",
+      "deadlineType": null,
+      "maxCharacters": 80000,
+      "startDate": null
     },
     {
       "id": "k38",
@@ -1236,7 +1781,21 @@
       "rules": "Jeżeli fabuła serii biegnie przez kilka tomów, wymagana jest gotowa całość. Samodzielne fabularnie tomy można zgłaszać osobno. Zakaz tworzenia tekstu z pomocą AI.",
       "link": "https://lepszeswiaty.pl/nabor/",
       "linkType": "organizator",
-      "otherLinks": []
+      "otherLinks": [],
+      "addedAt": "2026-11-06",
+      "lastVerifiedAt": "2026-12-02",
+      "verificationStatus": "sprawdzone",
+      "forms": [
+        "Powieść / książka"
+      ],
+      "submissionMethods": [
+        "Formularz online"
+      ],
+      "aiPolicy": "Zakaz generowania tekstu",
+      "debutPolicy": "Dopuszcza debiutantów",
+      "deadlineType": null,
+      "maxCharacters": null,
+      "startDate": "2026-11-01"
     },
     {
       "id": "k39",
@@ -1271,7 +1830,21 @@
       "linkType": "organizator",
       "otherLinks": [
         "https://fantazmaty.pl/pisz/nabor-tekstow/zasady-naborow-tekstow/"
-      ]
+      ],
+      "addedAt": "2026-11-06",
+      "lastVerifiedAt": "2026-12-02",
+      "verificationStatus": "sprawdzone",
+      "forms": [
+        "Opowiadanie"
+      ],
+      "submissionMethods": [
+        "Formularz online"
+      ],
+      "aiPolicy": "Zakaz generowania tekstu",
+      "debutPolicy": "Niepotwierdzone",
+      "deadlineType": null,
+      "maxCharacters": 100000,
+      "startDate": null
     },
     {
       "id": "k40",
@@ -1305,7 +1878,21 @@
       "linkType": "organizator",
       "otherLinks": [
         "https://fantazmaty.pl/pisz/nabor-tekstow/zasady-naborow-tekstow/"
-      ]
+      ],
+      "addedAt": "2026-11-06",
+      "lastVerifiedAt": "2026-12-02",
+      "verificationStatus": "sprawdzone",
+      "forms": [
+        "Opowiadanie"
+      ],
+      "submissionMethods": [
+        "Formularz online"
+      ],
+      "aiPolicy": "Zakaz generowania tekstu",
+      "debutPolicy": "Niepotwierdzone",
+      "deadlineType": null,
+      "maxCharacters": 20000,
+      "startDate": null
     },
     {
       "id": "k41",
@@ -1339,7 +1926,23 @@
       "rules": "Redakcja opisuje profil poszczególnych działów. Propozycję warto dopasować do właściwego działu.",
       "link": "https://magazynpismo.pl/dla-autorow/",
       "linkType": "organizator",
-      "otherLinks": []
+      "otherLinks": [],
+      "addedAt": "2026-11-06",
+      "lastVerifiedAt": null,
+      "verificationStatus": "brak osobnej daty weryfikacji",
+      "forms": [
+        "Opowiadanie",
+        "Wiersz",
+        "Esej / reportaż"
+      ],
+      "submissionMethods": [
+        "E-mail"
+      ],
+      "aiPolicy": "Niepotwierdzone",
+      "debutPolicy": "Niepotwierdzone",
+      "deadlineType": null,
+      "maxCharacters": null,
+      "startDate": null
     },
     {
       "id": "k42",
@@ -1371,7 +1974,22 @@
       "rules": "Niezamówione wiersze, opowiadania, dramaty i fragmenty powieści czekają na następny nabór tematyczny.",
       "link": "https://stonerpolski.pl/wspolpraca/",
       "linkType": "organizator",
-      "otherLinks": []
+      "otherLinks": [],
+      "addedAt": "2026-11-06",
+      "lastVerifiedAt": null,
+      "verificationStatus": "brak osobnej daty weryfikacji",
+      "forms": [
+        "Esej / reportaż",
+        "Inne"
+      ],
+      "submissionMethods": [
+        "E-mail"
+      ],
+      "aiPolicy": "Niepotwierdzone",
+      "debutPolicy": "Niepotwierdzone",
+      "deadlineType": null,
+      "maxCharacters": null,
+      "startDate": null
     },
     {
       "id": "k43",
@@ -1402,7 +2020,22 @@
       "rules": "Bibliografia książkowa jest bez znaczenia. Konieczne są spełnienie warunku dziennikarskiego i dowód publikacji.",
       "link": "https://www.fundacja-inspiratornia.org/projekty/konkurs-dla-dziennikarzy/konkurs-dla-dziennikarzy-regulamin",
       "linkType": "organizator",
-      "otherLinks": []
+      "otherLinks": [],
+      "addedAt": "2026-11-06",
+      "lastVerifiedAt": null,
+      "verificationStatus": "brak osobnej daty weryfikacji",
+      "forms": [
+        "Esej / reportaż"
+      ],
+      "submissionMethods": [
+        "E-mail",
+        "Formularz online"
+      ],
+      "aiPolicy": "Niepotwierdzone",
+      "debutPolicy": "Wymagana publikacja lub doświadczenie",
+      "deadlineType": null,
+      "maxCharacters": null,
+      "startDate": null
     },
     {
       "id": "k44",
@@ -1435,7 +2068,19 @@
       "linkType": "organizator",
       "otherLinks": [
         "https://www.senat.gov.pl/gfx/senat/userfiles/_public/aktualnosci/0_zdjecia_syty/regulamin_konkursu_2026.pdf"
-      ]
+      ],
+      "addedAt": "2026-11-06",
+      "lastVerifiedAt": null,
+      "verificationStatus": "brak osobnej daty weryfikacji",
+      "forms": [
+        "Esej / reportaż"
+      ],
+      "submissionMethods": [],
+      "aiPolicy": "Niepotwierdzone",
+      "debutPolicy": "Wymagana publikacja lub doświadczenie",
+      "deadlineType": null,
+      "maxCharacters": null,
+      "startDate": null
     },
     {
       "id": "k45",
@@ -1466,7 +2111,22 @@
       "rules": "Dwie kategorie określone w regulaminie. Wymagane aktualne orzeczenie o niepełnosprawności.",
       "link": "https://mimowszystko.org/relacje/slowa-dobrze-ze-jestescie-2027/",
       "linkType": "organizator",
-      "otherLinks": []
+      "otherLinks": [],
+      "addedAt": "2026-11-06",
+      "lastVerifiedAt": null,
+      "verificationStatus": "brak osobnej daty weryfikacji",
+      "forms": [
+        "Wiersz"
+      ],
+      "submissionMethods": [
+        "Formularz online",
+        "Poczta / kurier"
+      ],
+      "aiPolicy": "Niepotwierdzone",
+      "debutPolicy": "Niepotwierdzone",
+      "deadlineType": null,
+      "maxCharacters": null,
+      "startDate": null
     },
     {
       "id": "k46",
@@ -1500,7 +2160,21 @@
       "otherLinks": [
         "https://aktualnekonkursy.pl/konkursy-literackie/ad/xix-ogolnopolski-konkurs-poetycki-im-waclawa-iwaniuka%2C24805",
         "https://poezja.org/forum/utwor/258444-og%C3%B3lnopolski-konkurs-poetycki-im-wac%C5%82awa-iwaniuka-%E2%80%93-xix-edycja/"
-      ]
+      ],
+      "addedAt": "2026-11-06",
+      "lastVerifiedAt": null,
+      "verificationStatus": "brak osobnej daty weryfikacji",
+      "forms": [
+        "Wiersz"
+      ],
+      "submissionMethods": [
+        "Poczta / kurier"
+      ],
+      "aiPolicy": "Niepotwierdzone",
+      "debutPolicy": "Niepotwierdzone",
+      "deadlineType": "Stempel pocztowy",
+      "maxCharacters": null,
+      "startDate": null
     },
     {
       "id": "k47",
@@ -1528,10 +2202,24 @@
       "prizeTypes": [
         "Pieniądze"
       ],
-      "rules": "Osobny utwór można przygotować po angielsku. Przy rozważaniu tego samego projektu co w konkursie Astrid Lindgren uwzględnij warunki wyłączności tamtej edycji.",
+      "rules": "Sprawdź wymogi dotyczące reprezentacji agenta, wcześniejszej publikacji i wyłączności przed zgłoszeniem.",
       "link": "https://bathnovelaward.co.uk/childrens-novel-award/",
       "linkType": "organizator",
-      "otherLinks": []
+      "otherLinks": [],
+      "addedAt": "2026-11-06",
+      "lastVerifiedAt": null,
+      "verificationStatus": "brak osobnej daty weryfikacji",
+      "forms": [
+        "Powieść / książka"
+      ],
+      "submissionMethods": [
+        "Formularz online"
+      ],
+      "aiPolicy": "Niepotwierdzone",
+      "debutPolicy": "Dopuszcza debiutantów",
+      "deadlineType": null,
+      "maxCharacters": null,
+      "startDate": null
     },
     {
       "id": "k48",
@@ -1565,7 +2253,22 @@
       "linkType": "organizator",
       "otherLinks": [
         "https://www.pw.org/writing_contests/fish_short_story_prize"
-      ]
+      ],
+      "addedAt": "2026-11-06",
+      "lastVerifiedAt": null,
+      "verificationStatus": "brak osobnej daty weryfikacji",
+      "forms": [
+        "Opowiadanie"
+      ],
+      "submissionMethods": [
+        "Formularz online",
+        "Poczta / kurier"
+      ],
+      "aiPolicy": "Niepotwierdzone",
+      "debutPolicy": "Dopuszcza debiutantów",
+      "deadlineType": null,
+      "maxCharacters": null,
+      "startDate": null
     },
     {
       "id": "k49",
@@ -1597,7 +2300,22 @@
       "linkType": "organizator",
       "otherLinks": [
         "https://themothmagazine.com/directory/moth-poetry-prize-terms-and-conditions"
-      ]
+      ],
+      "addedAt": "2026-11-06",
+      "lastVerifiedAt": null,
+      "verificationStatus": "brak osobnej daty weryfikacji",
+      "forms": [
+        "Wiersz"
+      ],
+      "submissionMethods": [
+        "Formularz online",
+        "Poczta / kurier"
+      ],
+      "aiPolicy": "Niepotwierdzone",
+      "debutPolicy": "Niepotwierdzone",
+      "deadlineType": null,
+      "maxCharacters": null,
+      "startDate": null
     },
     {
       "id": "k50",
@@ -1632,7 +2350,21 @@
       "linkType": "organizator",
       "otherLinks": [
         "https://writersofthefuture.com/contest-rules-writers/"
-      ]
+      ],
+      "addedAt": "2026-11-06",
+      "lastVerifiedAt": null,
+      "verificationStatus": "brak osobnej daty weryfikacji",
+      "forms": [
+        "Opowiadanie"
+      ],
+      "submissionMethods": [
+        "Formularz online"
+      ],
+      "aiPolicy": "Niepotwierdzone",
+      "debutPolicy": "Dopuszcza debiutantów",
+      "deadlineType": null,
+      "maxCharacters": null,
+      "startDate": null
     },
     {
       "id": "k51",
@@ -1663,7 +2395,21 @@
       "rules": "Dopuszczone rękopisy osób przed debiutem i książki wydane samodzielnie.",
       "link": "https://www.exetercityofliterature.com/creative-opportunities/exeter-novel-prize",
       "linkType": "organizator",
-      "otherLinks": []
+      "otherLinks": [],
+      "addedAt": "2026-11-06",
+      "lastVerifiedAt": null,
+      "verificationStatus": "brak osobnej daty weryfikacji",
+      "forms": [
+        "Powieść / książka"
+      ],
+      "submissionMethods": [
+        "Formularz online"
+      ],
+      "aiPolicy": "Niepotwierdzone",
+      "debutPolicy": "Dopuszcza debiutantów",
+      "deadlineType": null,
+      "maxCharacters": null,
+      "startDate": null
     },
     {
       "id": "k52",
@@ -1696,7 +2442,21 @@
       "linkType": "organizator",
       "otherLinks": [
         "https://www.pw.org/content/novemberdecember_2026_recent_winners"
-      ]
+      ],
+      "addedAt": "2026-11-06",
+      "lastVerifiedAt": null,
+      "verificationStatus": "brak osobnej daty weryfikacji",
+      "forms": [
+        "Wiersz"
+      ],
+      "submissionMethods": [
+        "Formularz online"
+      ],
+      "aiPolicy": "Niepotwierdzone",
+      "debutPolicy": "Niepotwierdzone",
+      "deadlineType": null,
+      "maxCharacters": null,
+      "startDate": null
     },
     {
       "id": "k53",
@@ -1733,7 +2493,23 @@
       "linkType": "organizator",
       "otherLinks": [
         "https://skrajnieskonczony.pl/akcja-swiateczna/konkurs/"
-      ]
+      ],
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": null,
+      "verificationStatus": "brak osobnej daty weryfikacji",
+      "forms": [
+        "Opowiadanie",
+        "Wiersz",
+        "Esej / reportaż"
+      ],
+      "submissionMethods": [
+        "E-mail"
+      ],
+      "aiPolicy": "Tylko sprawdzanie pisowni",
+      "debutPolicy": "Niepotwierdzone",
+      "deadlineType": null,
+      "maxCharacters": null,
+      "startDate": null
     },
     {
       "id": "k54",
@@ -1746,7 +2522,7 @@
         "Dowolna",
         "Scenariusz"
       ],
-      "type": "Konkurs",
+      "type": "Scenariusze",
       "language": "polski",
       "conditional": false,
       "summary": "Pomysł na pełnometrażowy film fabularny.",
@@ -1766,7 +2542,21 @@
       "linkType": "organizator",
       "otherLinks": [
         "https://konkurswyobrazsobie.pl/"
-      ]
+      ],
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": null,
+      "verificationStatus": "brak osobnej daty weryfikacji",
+      "forms": [
+        "Scenariusz / dramat"
+      ],
+      "submissionMethods": [
+        "Formularz online"
+      ],
+      "aiPolicy": "Niepotwierdzone",
+      "debutPolicy": "Dopuszcza debiutantów",
+      "deadlineType": null,
+      "maxCharacters": null,
+      "startDate": null
     },
     {
       "id": "k55",
@@ -1799,7 +2589,21 @@
       "rules": "Fabuła musi korzystać z chronologii Świętego Cesarstwa Ingradyjskiego, nie później niż rok [578]. Chronologia do pobrania ze strony organizatora.",
       "link": "https://www.abyssos.com.pl/nabor-do-antologii/",
       "linkType": "organizator",
-      "otherLinks": []
+      "otherLinks": [],
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": null,
+      "verificationStatus": "brak osobnej daty weryfikacji",
+      "forms": [
+        "Konspekt"
+      ],
+      "submissionMethods": [
+        "E-mail"
+      ],
+      "aiPolicy": "Niepotwierdzone",
+      "debutPolicy": "Niepotwierdzone",
+      "deadlineType": null,
+      "maxCharacters": null,
+      "startDate": null
     },
     {
       "id": "k56",
@@ -1835,7 +2639,21 @@
       "linkType": "organizator",
       "otherLinks": [
         "https://fantazje.adastra.zgora.pl/"
-      ]
+      ],
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": null,
+      "verificationStatus": "brak osobnej daty weryfikacji",
+      "forms": [
+        "Opowiadanie"
+      ],
+      "submissionMethods": [
+        "E-mail"
+      ],
+      "aiPolicy": "Niepotwierdzone",
+      "debutPolicy": "Niepotwierdzone",
+      "deadlineType": null,
+      "maxCharacters": 30000,
+      "startDate": null
     },
     {
       "id": "k57",
@@ -1868,7 +2686,21 @@
       "otherLinks": [
         "https://konkursyipromocje.pl/bialoborskie-centrum-kultury-i-rekreacji/o-jablko-damiany-trzy-wiersze-na-szosta-edycje-konkursu",
         "https://www.e-konkursy.info/konkurs/vi-ogolnopolski-konkurs-poetycki-o-jablko-damiany1"
-      ]
+      ],
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": null,
+      "verificationStatus": "częściowo potwierdzone",
+      "forms": [
+        "Wiersz"
+      ],
+      "submissionMethods": [
+        "Poczta / kurier"
+      ],
+      "aiPolicy": "Niepotwierdzone",
+      "debutPolicy": "Niepotwierdzone",
+      "deadlineType": null,
+      "maxCharacters": null,
+      "startDate": null
     },
     {
       "id": "k58",
@@ -1903,7 +2735,23 @@
       "linkType": "organizator",
       "otherLinks": [
         "https://biblioteka.bydgoszcz.pl/wydarzenia/vii-ogolnopolski-konkurs-literacki-im-wandy-dobaczewskiej-na-chwale-slonca/"
-      ]
+      ],
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": null,
+      "verificationStatus": "brak osobnej daty weryfikacji",
+      "forms": [
+        "Opowiadanie",
+        "Wiersz"
+      ],
+      "submissionMethods": [
+        "E-mail",
+        "Poczta / kurier"
+      ],
+      "aiPolicy": "Niepotwierdzone",
+      "debutPolicy": "Niepotwierdzone",
+      "deadlineType": "Stempel pocztowy",
+      "maxCharacters": 5400,
+      "startDate": null
     },
     {
       "id": "k59",
@@ -1936,7 +2784,22 @@
       "otherLinks": [
         "https://konkursydladzieci.eu/zobacz/xli-ogolnopolski-konkurs-poetycki-o-herb-grodu-miasta-chrzanowa-2027/",
         "https://www.mckis.chrzanow.pl/wydarzenie/xxxxi-edycje-ogolnopolskiego-konkursu-poetyckiego-o-herb-grodu-miasta-chrzanowa/"
-      ]
+      ],
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": null,
+      "verificationStatus": "częściowo potwierdzone",
+      "forms": [
+        "Wiersz"
+      ],
+      "submissionMethods": [
+        "Poczta / kurier",
+        "Osobiście"
+      ],
+      "aiPolicy": "Niepotwierdzone",
+      "debutPolicy": "Niepotwierdzone",
+      "deadlineType": "Stempel pocztowy",
+      "maxCharacters": null,
+      "startDate": null
     },
     {
       "id": "k60",
@@ -1971,7 +2834,21 @@
       "rules": "Warunek wydania książki w 2026 roku. Nie zgłaszaj niewydanego manuskryptu.",
       "link": "https://pyrkon.pl/coraz-blizej-pyrkon/fantastycznie-utalentowani-powracaja-rusza-iv-edycja-konkursu/",
       "linkType": "organizator",
-      "otherLinks": []
+      "otherLinks": [],
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": null,
+      "verificationStatus": "brak osobnej daty weryfikacji",
+      "forms": [
+        "Wydana książka"
+      ],
+      "submissionMethods": [
+        "Formularz online"
+      ],
+      "aiPolicy": "Niepotwierdzone",
+      "debutPolicy": "Wymagana publikacja",
+      "deadlineType": null,
+      "maxCharacters": null,
+      "startDate": null
     },
     {
       "id": "k61",
@@ -2003,7 +2880,21 @@
       "linkType": "organizator",
       "otherLinks": [
         "https://aktualnekonkursy.pl/konkursy-literackie/ad/xx-konkurs-tworczosci-milosnej-ja-cie-kocham-a-ty-pisz-im-mariusza-kargula,24882"
-      ]
+      ],
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": null,
+      "verificationStatus": "częściowo potwierdzone",
+      "forms": [
+        "Wiersz"
+      ],
+      "submissionMethods": [
+        "Poczta / kurier"
+      ],
+      "aiPolicy": "Niepotwierdzone",
+      "debutPolicy": "Niepotwierdzone",
+      "deadlineType": "Wpływ do organizatora",
+      "maxCharacters": null,
+      "startDate": null
     },
     {
       "id": "k62",
@@ -2035,7 +2926,21 @@
       "linkType": "organizator",
       "otherLinks": [
         "https://informacjelodzkie.pl/20261201765572/wiersze-moga-trafic-do-ksiazki-kwadratura-szuka-poetow-z-calej-polski"
-      ]
+      ],
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": null,
+      "verificationStatus": "brak osobnej daty weryfikacji",
+      "forms": [
+        "Tomik poetycki"
+      ],
+      "submissionMethods": [
+        "E-mail"
+      ],
+      "aiPolicy": "Zakaz generowania tekstu",
+      "debutPolicy": "Niepotwierdzone",
+      "deadlineType": null,
+      "maxCharacters": null,
+      "startDate": null
     },
     {
       "id": "k63",
@@ -2068,7 +2973,22 @@
       "linkType": "organizator",
       "otherLinks": [
         "https://edupolis.pl/2767%2Cxiv-edycja-konkursu-rynna-poetycka"
-      ]
+      ],
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": null,
+      "verificationStatus": "brak osobnej daty weryfikacji",
+      "forms": [
+        "Wiersz"
+      ],
+      "submissionMethods": [
+        "E-mail",
+        "Osobiście"
+      ],
+      "aiPolicy": "Niepotwierdzone",
+      "debutPolicy": "Niepotwierdzone",
+      "deadlineType": null,
+      "maxCharacters": null,
+      "startDate": null
     },
     {
       "id": "k64",
@@ -2101,7 +3021,23 @@
       "otherLinks": [
         "https://biblioteka-dg.pl/",
         "https://dabrowski24.pl/20261201171470/bobr-piernikowa-latte-i-swiateczny-sekret-biblioteka-czeka-na-opowiadania"
-      ]
+      ],
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": null,
+      "verificationStatus": "częściowo potwierdzone",
+      "forms": [
+        "Opowiadanie"
+      ],
+      "submissionMethods": [
+        "E-mail",
+        "Poczta / kurier",
+        "Osobiście"
+      ],
+      "aiPolicy": "Niepotwierdzone",
+      "debutPolicy": "Niepotwierdzone",
+      "deadlineType": null,
+      "maxCharacters": null,
+      "startDate": null
     },
     {
       "id": "k65",
@@ -2114,14 +3050,14 @@
         "Scenariusz",
         "Dramat"
       ],
-      "type": "Konkurs",
+      "type": "Scenariusze",
       "language": "polski",
       "conditional": true,
       "summary": "Konkurs dramatopisarski na komedię pod hasłem „Żarty się skończyły?”. Nabór rusza dopiero 2.02.2027.",
       "length": "Jeden scenariusz teatralny do realizacji w Teatrze Telewizji; szczegółowe wymogi formalne w regulaminie.",
       "format": "Scenariusz teatralny",
       "submission": "Elektronicznie od 2 do 28 lutego 2027, według procedury konkursowej.",
-      "eligibility": "Pełnoletni autorzy. Nabór jeszcze nie jest otwarty.",
+      "eligibility": "Pełnoletni autorzy.",
       "fee": null,
       "feeClass": "niepotwierdzone",
       "prize": "75 000 zł i realizacja, 25 000 zł oraz 15 000 zł.",
@@ -2137,7 +3073,32 @@
         "https://s.tvp.pl/repository/attachment/f/a/0/fa0de71e384b4fb8ba4e6716bad08c07.pdf",
         "https://aktualnekonkursy.pl/ad/konkursy-literackie%2C3/narracje-nieobecne-konkurs-na-scenariusz-teatralny-dla-teatru-telewizji%2C24938"
       ],
-      "startDate": "2027-02-02"
+      "startDate": "2027-02-02",
+      "addedAt": "2026-12-02",
+      "lastVerifiedAt": null,
+      "verificationStatus": "brak osobnej daty weryfikacji",
+      "forms": [
+        "Scenariusz / dramat"
+      ],
+      "submissionMethods": [
+        "Formularz online"
+      ],
+      "aiPolicy": "Niepotwierdzone",
+      "debutPolicy": "Niepotwierdzone",
+      "deadlineType": null,
+      "maxCharacters": null
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-02",
+      "description": "Dodano 13 konkursów i naborów (k53–k65), uzupełniono zasady Fantazmatów.",
+      "added": 13
+    },
+    {
+      "date": "2026-11-06",
+      "description": "Pierwsze zestawienie 52 pozycji.",
+      "added": 52
     }
   ]
 }
