@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-06",
-  "notice": "Stan na 6 listopada 2026. Przed wysłaniem tekstu sprawdź aktualny regulamin i termin.",
+  "updated": "2026-12-02",
+  "notice": "Aktualizacja: 2 grudnia 2026. Dodano nowe nabory i zweryfikowano wybrane trwające. Zakończone konkursy pozostają w archiwum (filtr „Pokaż po terminie”). Przed wysłaniem sprawdź aktualny regulamin i termin.",
   "entries": [
     {
       "id": "k01",
@@ -286,7 +286,7 @@
         "Publikacja",
         "Rzeczowe / inne"
       ],
-      "rules": "„Boski Skryba” pasuje do 6–10 lat. Bez ilustracji, AI, wcześniejszej publikacji, nagród i wyróżnień oraz zgłoszenia do druku lub oceny u wydawcy.",
+      "rules": "Bez ilustracji, AI, wcześniejszej publikacji, nagród i wyróżnień oraz zgłoszenia do druku lub oceny u wydawcy.",
       "link": "https://calapolskaczytadzieciom.pl/wp-content/uploads/2026/06/Regulamin-VII-Konkursu-AL-END-1.pdf",
       "linkType": "organizator",
       "otherLinks": [
@@ -1198,7 +1198,7 @@
       "prizeTypes": [
         "Publikacja"
       ],
-      "rules": "Długość liczona bez tytułu. Organizator prosi o klimat klasycznego RPG i wyklucza wykorzystywanie cudzego świata oraz postaci.",
+      "rules": "Długość bez tytułu; własny świat i postaci, klimat klasycznego RPG. Zakaz tekstów napisanych lub przeredagowanych przez AI. Od zgłoszenia do decyzji nie wolno zgłaszać tego samego tekstu gdzie indziej.",
       "link": "https://fantazmaty.pl/pisz/nabor-tekstow/to-byl-porzadny-loch/",
       "linkType": "organizator",
       "otherLinks": [
@@ -1266,7 +1266,7 @@
       "prizeTypes": [
         "Publikacja"
       ],
-      "rules": "Status edycji sprawdzony 6.11.2026. Teksty oceniane zgodnie z zasadami naborów Fantazmatów.",
+      "rules": "Nabór potwierdzony 2.12.2026. Zasady z 10.11.2026: zamknięta historia, bez fanfików i tekstów napisanych lub przeredagowanych przez AI. Od zgłoszenia do decyzji zakaz równoległych zgłoszeń.",
       "link": "https://fantazmaty.pl/pisz/nabor-tekstow/fantazmaty/",
       "linkType": "organizator",
       "otherLinks": [
@@ -1300,7 +1300,7 @@
       "prizeTypes": [
         "Publikacja"
       ],
-      "rules": "Osobny formularz i limit długości niż przy Fantazmatach 7.",
+      "rules": "Nabór potwierdzony 2.12.2026. Zasady z 10.11.2026: zamknięta historia, bez fanfików i tekstów napisanych lub przeredagowanych przez AI. Od zgłoszenia do decyzji zakaz równoległych zgłoszeń.",
       "link": "https://fantazmaty.pl/pisz/nabor-tekstow/nanofantazje/",
       "linkType": "organizator",
       "otherLinks": [
@@ -1463,7 +1463,7 @@
         "Pieniądze",
         "Publikacja"
       ],
-      "rules": "Dwie kategorie określone w regulaminie. Nie zakładam posiadania orzeczenia.",
+      "rules": "Dwie kategorie określone w regulaminie. Wymagane aktualne orzeczenie o niepełnosprawności.",
       "link": "https://mimowszystko.org/relacje/slowa-dobrze-ze-jestescie-2027/",
       "linkType": "organizator",
       "otherLinks": []
@@ -1485,7 +1485,7 @@
       "length": "5 wierszy. Utwory wcześniej niepublikowane w książkach i nienagradzane.",
       "format": "Poezja",
       "submission": "Wydruki pocztą do GOKiR w Siedliszczu. Decyduje stempel.",
-      "eligibility": "18+ i obywatelstwo polskie. Jeżeli je masz, spełniasz warunek osobowy.",
+      "eligibility": "18+ i obywatelstwo polskie.",
       "fee": null,
       "feeClass": "niepotwierdzone",
       "prize": "2 500 zł i medal. Możliwe 2 wyróżnienia po 1 000 zł oraz publikacja.",
@@ -1697,6 +1697,281 @@
       "otherLinks": [
         "https://www.pw.org/content/novemberdecember_2026_recent_winners"
       ]
+    },
+    {
+      "id": "k53",
+      "title": "Akcja Świąteczna 2026 • Skrajnie Skończony",
+      "deadline": "2026-12-14",
+      "categories": [
+        "Proza",
+        "Poezja",
+        "Inne"
+      ],
+      "genres": [
+        "Dowolna",
+        "Esej",
+        "Poezja"
+      ],
+      "type": "Konkurs",
+      "language": "polski",
+      "conditional": false,
+      "summary": "Krótki tekst o zimie, świętach lub pomaganiu; swobodna konwencja.",
+      "length": "Jeden utwór, do 5 stron znormalizowanych (ok. 9 000 znaków ze spacjami).",
+      "format": "Opowiadanie / wiersz / esej",
+      "submission": "Do 23:59 na skrajnieskonczony@gmail.com, DOCX/ODT/PDF, z danymi lub pseudonimem i oznaczeniem grupy wiekowej.",
+      "eligibility": "Mieszkańcy Polski; niepełnoletni za zgodą opiekuna.",
+      "fee": "0 zł",
+      "feeClass": "bezpłatne",
+      "prize": "50 laureatów otrzyma po 2 książki; publikacja w bezpłatnym e-booku.",
+      "topCashPln": null,
+      "prizeTypes": [
+        "Publikacja",
+        "Rzeczowe / inne"
+      ],
+      "rules": "Niepublikowany tekst. Zakaz generowania i przeredagowywania przez AI; dozwolone automatyczne sprawdzanie pisowni. Nieodpłatna licencja niewyłączna. Darowizna dobrowolna.",
+      "link": "https://skrajnieskonczony.pl/regulamin-akcja-swiateczna-2026/",
+      "linkType": "organizator",
+      "otherLinks": [
+        "https://skrajnieskonczony.pl/akcja-swiateczna/konkurs/"
+      ]
+    },
+    {
+      "id": "k54",
+      "title": "Wyobraź sobie • VI konkurs na pomysł filmowy",
+      "deadline": "2027-01-07",
+      "categories": [
+        "Inne"
+      ],
+      "genres": [
+        "Dowolna",
+        "Scenariusz"
+      ],
+      "type": "Konkurs",
+      "language": "polski",
+      "conditional": false,
+      "summary": "Pomysł na pełnometrażowy film fabularny.",
+      "length": "Treatment 9–15 stron bez tytułowej, 2 200–3 000 znaków ze spacjami na stronę, oraz logline.",
+      "format": "Treatment filmowy",
+      "submission": "PDF przez formularz do 23:59; potwierdzenie zgłoszenia i umowy licencyjnej e-mailem.",
+      "eligibility": "Pełnoletni autorzy, również bez doświadczenia filmowego.",
+      "fee": null,
+      "feeClass": "niepotwierdzone",
+      "prize": "35 000 / 30 000 / 25 000 zł.",
+      "topCashPln": 35000,
+      "prizeTypes": [
+        "Pieniądze"
+      ],
+      "rules": "Treatment zawiera fabułę, nie dodatkowe opisy postaci i lokacji. Zapoznaj się z umową licencyjną i wymogami formatowania.",
+      "link": "https://konkurswyobrazsobie.pl/regulamin/",
+      "linkType": "organizator",
+      "otherLinks": [
+        "https://konkurswyobrazsobie.pl/"
+      ]
+    },
+    {
+      "id": "k55",
+      "title": "Przez prochy przeszłości • Abyssos",
+      "deadline": "2027-01-31",
+      "categories": [
+        "Proza"
+      ],
+      "genres": [
+        "Fantasy",
+        "Fantastyka",
+        "Dark fantasy"
+      ],
+      "type": "Nabór",
+      "language": "polski",
+      "conditional": false,
+      "summary": "Dwustopniowy nabór do antologii w świecie Oculum Mundi.",
+      "length": "Na pierwszym etapie wyłącznie konspekt: bohaterowie, wydarzenia i plan fabuły. Limit objętości niepodany w ogłoszeniu.",
+      "format": "Konspekt opowiadania / antologia",
+      "submission": "E-mail na antologia@abyssos.com.pl. Nie wysyłaj gotowego opowiadania.",
+      "eligibility": "Otwarty nabór propozycji; wybrani autorzy napiszą pełne opowiadania.",
+      "fee": null,
+      "feeClass": "niepotwierdzone",
+      "prize": "Publikacja; trzej najlepsi otrzymają dodatkowo po 4 książki z oferty wydawnictwa.",
+      "topCashPln": null,
+      "prizeTypes": [
+        "Publikacja",
+        "Rzeczowe / inne"
+      ],
+      "rules": "Fabuła musi korzystać z chronologii Świętego Cesarstwa Ingradyjskiego, nie później niż rok [578]. Chronologia do pobrania ze strony organizatora.",
+      "link": "https://www.abyssos.com.pl/nabor-do-antologii/",
+      "linkType": "organizator",
+      "otherLinks": []
+    },
+    {
+      "id": "k56",
+      "title": "Fantazje Zielonogórskie • XVII, Dziki Zachód",
+      "deadline": "2027-02-28",
+      "categories": [
+        "Proza"
+      ],
+      "genres": [
+        "Fantasy",
+        "SF",
+        "Horror",
+        "Fantastyka"
+      ],
+      "type": "Konkurs",
+      "language": "polski",
+      "conditional": false,
+      "summary": "Fantastyczne opowiadanie związane z Zieloną Górą; motyw Dzikiego Zachodu, także metaforycznie.",
+      "length": "Jedno opowiadanie do 30 000 znaków ze spacjami.",
+      "format": "Opowiadanie fantastyczne",
+      "submission": "DOC/RTF/ODT/PDF na fantazjekonkurs@gmail.com; w treści dane, adres, telefon, biogram i oświadczenie autorskie.",
+      "eligibility": "Otwarty konkurs; niepełnoletni za zgodą opiekuna.",
+      "fee": null,
+      "feeClass": "niepotwierdzone",
+      "prize": "1 500 zł i statuetka; wyróżnione utwory w antologii.",
+      "topCashPln": 1500,
+      "prizeTypes": [
+        "Pieniądze",
+        "Publikacja"
+      ],
+      "rules": "Tekst oryginalny, nienagradzany i niepublikowany, również w internecie. Laureaci udzielają nieodpłatnej licencji niewyłącznej o zakresie opisanym w regulaminie.",
+      "link": "https://fantazje.adastra.zgora.pl/regulamin-10-edycji/",
+      "linkType": "organizator",
+      "otherLinks": [
+        "https://fantazje.adastra.zgora.pl/"
+      ]
+    },
+    {
+      "id": "k57",
+      "title": "O Jabłko Damiany • VI, Biały Bór",
+      "deadline": "2027-02-28",
+      "categories": [
+        "Poezja"
+      ],
+      "genres": [
+        "Poezja"
+      ],
+      "type": "Konkurs",
+      "language": "polski",
+      "conditional": false,
+      "summary": "Ogólnopolski konkurs poetycki.",
+      "length": "Jeden zestaw trzech wierszy.",
+      "format": "Poezja",
+      "submission": "Przesyłka pocztowa do Białoborskiego Centrum Kultury i Rekreacji, teksty pod godłem.",
+      "eligibility": "Pełnoletni autorzy.",
+      "fee": null,
+      "feeClass": "niepotwierdzone",
+      "prize": "1 000 / 800 / 500 zł.",
+      "topCashPln": 1000,
+      "prizeTypes": [
+        "Pieniądze"
+      ],
+      "rules": "Utwory niepublikowane i nieoceniane w innych konkursach według dostępnych ogłoszeń. Pełny PDF organizatora nie został odczytany podczas aktualizacji; sprawdź wymogi przed wysłaniem.",
+      "link": "https://bckbialybor.naszgok.pl/pliki/plik/regulamin-vi-ogolnopolski-konkurs-poetycki-o-jablko-damiany-1793967063.pdf",
+      "linkType": "organizator",
+      "otherLinks": [
+        "https://konkursyipromocje.pl/bialoborskie-centrum-kultury-i-rekreacji/o-jablko-damiany-trzy-wiersze-na-szosta-edycje-konkursu",
+        "https://www.e-konkursy.info/konkurs/vi-ogolnopolski-konkurs-poetycki-o-jablko-damiany1"
+      ]
+    },
+    {
+      "id": "k58",
+      "title": "Na chwałę słońca • VII, im. Wandy Dobaczewskiej",
+      "deadline": "2027-03-31",
+      "categories": [
+        "Proza",
+        "Poezja"
+      ],
+      "genres": [
+        "Dowolna",
+        "Poezja"
+      ],
+      "type": "Konkurs",
+      "language": "polski",
+      "conditional": false,
+      "summary": "Otwarty konkurs krótkiej prozy lub poezji o dowolnym temacie.",
+      "length": "Proza do 5 400 znaków ze spacjami albo maksymalnie 3 wiersze. Calibri 12.",
+      "format": "Krótka proza / poezja",
+      "submission": "Word na promocja@wimbp.bydgoszcz.pl do 23:59 z podpisanymi skanami załączników; alternatywnie pocztą (stempel), wydruk i pendrive.",
+      "eligibility": "Dorośli 18+; osobna kategoria 12–17 lat.",
+      "fee": null,
+      "feeClass": "niepotwierdzone",
+      "prize": "Nagrody pieniężne i rzeczowe.",
+      "topCashPln": null,
+      "prizeTypes": [
+        "Pieniądze",
+        "Rzeczowe / inne"
+      ],
+      "rules": "Jedna kategoria rodzajowa, jedno zgłoszenie pod godłem. Teksty samodzielne, niepublikowane (także online), nienagradzane.",
+      "link": "https://biblioteka.bydgoszcz.pl/wp-content/uploads/2026/11/Regulamin-VII-Ogolnopolskiego-Konkursu-Literackiego-im.-Wandy-Dobaczewskiej.pdf",
+      "linkType": "organizator",
+      "otherLinks": [
+        "https://biblioteka.bydgoszcz.pl/wydarzenia/vii-ogolnopolski-konkurs-literacki-im-wandy-dobaczewskiej-na-chwale-slonca/"
+      ]
+    },
+    {
+      "id": "k59",
+      "title": "O Herb Grodu Miasta Chrzanowa • XLI",
+      "deadline": "2027-03-31",
+      "categories": [
+        "Poezja"
+      ],
+      "genres": [
+        "Poezja"
+      ],
+      "type": "Konkurs",
+      "language": "polski",
+      "conditional": false,
+      "summary": "Dwie kategorie: tematyka chrzanowska oraz dowolna.",
+      "length": "1–3 wiersze na kategorię; można wziąć udział w obu, używając różnych utworów i godeł.",
+      "format": "Poezja",
+      "submission": "Trzy wydruki każdego wiersza, godło, osobna koperta z dokumentami; poczta (stempel) lub osobiście, MCKiS Chrzanów, ul. Broniewskiego 4.",
+      "eligibility": "Osobna grupa dorosłych; wyłączeni laureaci dwóch poprzednich edycji.",
+      "fee": null,
+      "feeClass": "niepotwierdzone",
+      "prize": "Dorośli: 800 / 600 / 400 zł w każdej kategorii.",
+      "topCashPln": 800,
+      "prizeTypes": [
+        "Pieniądze"
+      ],
+      "rules": "Teksty niepublikowane i nienagradzane. Nagrody do odbioru osobiście. Oficjalna strona była niedostępna podczas sprawdzania; szczegóły potwierdzono w ogłoszeniach.",
+      "link": "https://www2020.powiat-chrzanowski.pl/wydarzenia/2026-11-10-xxxxi-ogolnopolski-konkurs-poetycki-o-herb-grodu-miasta-chrzanowa.html",
+      "linkType": "organizator",
+      "otherLinks": [
+        "https://konkursydladzieci.eu/zobacz/xli-ogolnopolski-konkurs-poetycki-o-herb-grodu-miasta-chrzanowa-2027/",
+        "https://www.mckis.chrzanow.pl/wydarzenie/xxxxi-edycje-ogolnopolskiego-konkursu-poetyckiego-o-herb-grodu-miasta-chrzanowa/"
+      ]
+    },
+    {
+      "id": "k60",
+      "title": "Fantastycznie Utalentowani • IV, Pyrkon",
+      "deadline": "2027-02-28",
+      "categories": [
+        "Proza"
+      ],
+      "genres": [
+        "Fantasy",
+        "SF",
+        "Horror",
+        "Fantastyka",
+        "Dla dzieci",
+        "Młodzieżowa"
+      ],
+      "type": "Konkurs",
+      "language": "polski",
+      "conditional": true,
+      "summary": "Nagroda za już wydaną fantastykę, także dziecięcą i młodzieżową; nie jest naborem rękopisów.",
+      "length": "Publikacja z premierą w okresie 1.01–31.12.2026.",
+      "format": "Wydana książka",
+      "submission": "Osobne formularze dla książek i literatury dziecięcej/młodzieżowej na stronie Pyrkonu.",
+      "eligibility": "Zgłaszają wydawcy, autorzy lub czytelnicy; kwalifikacja wg regulaminu kategorii.",
+      "fee": null,
+      "feeClass": "niepotwierdzone",
+      "prize": "Wyróżnienie w konkursie Pyrkonu; szczegóły w regulaminach kategorii.",
+      "topCashPln": null,
+      "prizeTypes": [
+        "Inne / nieokreślone"
+      ],
+      "rules": "Warunek wydania książki w 2026 roku. Nie zgłaszaj niewydanego manuskryptu.",
+      "link": "https://pyrkon.pl/coraz-blizej-pyrkon/fantastycznie-utalentowani-powracaja-rusza-iv-edycja-konkursu/",
+      "linkType": "organizator",
+      "otherLinks": []
     }
   ]
 }
