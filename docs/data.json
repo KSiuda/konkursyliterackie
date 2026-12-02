@@ -1972,6 +1972,70 @@
       "link": "https://pyrkon.pl/coraz-blizej-pyrkon/fantastycznie-utalentowani-powracaja-rusza-iv-edycja-konkursu/",
       "linkType": "organizator",
       "otherLinks": []
+    },
+    {
+      "id": "k61",
+      "title": "Ja Cię kocham, a Ty pisz! • XX, im. Mariusza Kargula",
+      "deadline": "2027-01-08",
+      "categories": [
+        "Poezja"
+      ],
+      "genres": [
+        "Poezja"
+      ],
+      "type": "Konkurs",
+      "language": "polski",
+      "conditional": false,
+      "summary": "Jubileuszowy konkurs poezji miłosnej.",
+      "length": "Do 3 wierszy o tematyce miłosnej.",
+      "format": "Poezja",
+      "submission": "Trzy wydruki pocztą do Krasnostawskiego Domu Kultury; prace muszą dotrzeć do 8.01. Formularze na stronie organizatora.",
+      "eligibility": "Osobne kategorie młodzieży i dorosłych.",
+      "fee": null,
+      "feeClass": "niepotwierdzone",
+      "prize": "Pula 3 600 zł.",
+      "topCashPln": null,
+      "prizeTypes": [
+        "Pieniądze"
+      ],
+      "rules": "Utwory oryginalne, niepublikowane i nienagradzane. Liczba tekstów, sposób wysyłki i pula według dodatkowego ogłoszenia; pełny regulamin podlinkowany na stronie organizatora.",
+      "link": "https://www.kultura.krasnystaw.pl/a/xx-konkurs-tworczosci-milosnej-ja-cie-kocham-a-ty-pisz-im-mariusza-kargula",
+      "linkType": "organizator",
+      "otherLinks": [
+        "https://aktualnekonkursy.pl/konkursy-literackie/ad/xx-konkurs-tworczosci-milosnej-ja-cie-kocham-a-ty-pisz-im-mariusza-kargula,24882"
+      ]
+    },
+    {
+      "id": "k62",
+      "title": "Kwadratura • Łódzki Dom Kultury",
+      "deadline": "2027-01-10",
+      "categories": [
+        "Poezja"
+      ],
+      "genres": [
+        "Poezja"
+      ],
+      "type": "Konkurs",
+      "language": "polski",
+      "conditional": false,
+      "summary": "Konkurs na tom poetycki ogłoszony 1 grudnia 2026.",
+      "length": "Zestaw 20 wierszy o dowolnej tematyce.",
+      "format": "Tom poetycki",
+      "submission": "RTF, DOC lub DOCX na groblinski@ldk.lodz.pl; szczegóły zgłoszenia na stronie organizatora.",
+      "eligibility": "Pełnoletni autorzy zrzeszeni i niezrzeszeni; wyłączeni pracownicy ŁDK.",
+      "fee": null,
+      "feeClass": "niepotwierdzone",
+      "prize": "Wydanie tomu w serii poetyckiej Kwadratura.",
+      "topCashPln": null,
+      "prizeTypes": [
+        "Publikacja"
+      ],
+      "rules": "Teksty niepublikowane także w internecie, nienagradzane, po polsku i bez pomocy AI. Wyniki 1.03.2027.",
+      "link": "https://ldk.lodz.pl/ogolnopolski-konkurs-poetycki-kwadratura-na-tom-poetycki/",
+      "linkType": "organizator",
+      "otherLinks": [
+        "https://informacjelodzkie.pl/20261201765572/wiersze-moga-trafic-do-ksiazki-kwadratura-szuka-poetow-z-calej-polski"
+      ]
     }
   ]
 }
